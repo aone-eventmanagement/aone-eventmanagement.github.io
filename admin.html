@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0A1628">
+<title>A One Admin</title>
+<link rel="icon" href="assets/icon-48.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0F213E;--navy-d:#0A1628;--navy-dd:#060E1B;--navy-l:#1B3560;--gold:#D4AF37;--gold-l:#F3E5AB;--bg:#eef1f6;--card:#fff;--text:#1c2638;--muted:#5b6678;--line:#dfe4ee;--ok:#1d6b34;--bad:#b3261e}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:Poppins,system-ui,sans-serif;background:var(--bg);color:var(--text);font-size:15px;line-height:1.5;padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+[hidden]{display:none!important}
+h1,h2,h3{font-family:'Cormorant Garamond',serif}
+.top{position:sticky;top:0;z-index:20;background:var(--navy-d);color:#fff;display:flex;align-items:center;gap:12px;padding:10px 16px;border-bottom:2px solid var(--gold)}
+.top img{height:38px}
+.top b{font:700 1.25rem 'Cormorant Garamond',serif;color:var(--gold-l);flex:1}
+.wrap{max-width:1000px;margin:0 auto;padding:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:8px 16px;border-radius:10px;border:1.5px solid transparent;font-weight:500;font-size:.88rem;background:var(--navy);color:var(--gold-l);text-decoration:none;white-space:nowrap}
+.btn:active{transform:scale(.98)}
+.btn[disabled]{opacity:.6}
+.btn.gold{background:linear-gradient(120deg,#c49a45,#F3E5AB,#c49a45);color:var(--navy-dd)}
+.btn.wa{background:#25d366;color:#06361a}
+.btn.line{background:#fff;border-color:var(--navy);color:var(--navy)}
+.btn.danger{background:#fff;border-color:var(--bad);color:var(--bad)}
+.btn.sm{min-height:38px;padding:6px 12px;font-size:.8rem}
+.card{background:var(--card);border-radius:14px;padding:16px;box-shadow:0 2px 10px rgba(10,22,40,.07);margin-bottom:14px;border:1px solid var(--line)}
+label{display:block;font-size:.78rem;font-weight:500;color:var(--navy);margin-bottom:4px}
+input,select,textarea{width:100%;min-height:44px;padding:8px 12px;border:1.5px solid var(--line);border-radius:10px;background:#fff;outline:none}
+input:focus,select:focus,textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(212,175,55,.2)}
+textarea{min-height:80px;resize:vertical}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.muted{color:var(--muted);font-size:.82rem}
+.spacer{flex:1}
+/* login */
+#login{min-height:100vh;display:grid;place-items:center;padding:20px;background:radial-gradient(circle at 50% 30%,var(--navy-l),var(--navy-dd))}
+#login .card{width:100%;max-width:360px;text-align:center;border-top:4px solid var(--gold)}
+#login img{width:150px;margin:0 auto 10px;background:var(--navy-d);padding:10px;border-radius:12px}
+#login h1{color:var(--navy);margin-bottom:12px}
+#login input{text-align:center;letter-spacing:6px;font-size:1.3rem;margin-bottom:12px}
+.err{color:var(--bad);font-size:.85rem;margin-top:10px;min-height:1.2em}
+/* tabs */
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:repeat(4,1fr);background:var(--navy-d);border-top:2px solid var(--gold);padding-bottom:env(safe-area-inset-bottom)}
+.tabs button{background:none;border:0;color:#b9c4da;padding:10px 4px 8px;font-size:.72rem;display:flex;flex-direction:column;align-items:center;gap:2px}
+.tabs button span{font-size:1.25rem;line-height:1}
+.tabs button[aria-selected=true]{color:var(--gold)}
+/* chips */
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:10px;scrollbar-width:none}
+.chip{flex:none;border:1.5px solid var(--navy);background:#fff;color:var(--navy);border-radius:30px;padding:5px 12px;font-size:.8rem;font-weight:500}
+.chip[aria-pressed=true]{background:var(--navy);color:var(--gold-l)}
+.chip i{font-style:normal;opacity:.7;margin-left:4px}
+.badge{display:inline-block;padding:2px 10px;border-radius:20px;font-size:.7rem;font-weight:600;letter-spacing:.5px}
+.s-NEW{background:#e3ecff;color:#1b3f9a}.s-CONTACTED{background:#fff1d6;color:#8a5a00}.s-QUOTED{background:#efe3ff;color:#5b2a9a}
+.s-CONFIRMED{background:#dff3e5;color:var(--ok)}.s-COMPLETED{background:#e6e9ef;color:#44506a}.s-LOST{background:#fde4e2;color:var(--bad)}.s-BLOCKED{background:#e6e9ef;color:#44506a}
+.lead h3{font-size:1.3rem;color:var(--navy);line-height:1.2}
+.lead .meta{display:grid;grid-template-columns:1fr 1fr;gap:2px 12px;margin:8px 0;font-size:.84rem;color:var(--muted)}
+.lead .meta b{color:var(--text);font-weight:500}
+.lead .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.lead select{width:auto;min-height:38px;font-size:.8rem;padding:4px 8px}
+/* quote */
+.items{width:100%;border-collapse:collapse}
+.item{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px 0;border-bottom:1px dashed var(--line)}
+.item .full{grid-column:1/-1}
+.item .amt{align-self:end;text-align:right;font-weight:600;padding-bottom:10px}
+.totals{margin-left:auto;max-width:360px}
+.totals .t{display:flex;justify-content:space-between;padding:5px 0}
+.totals .grand{border-top:2px solid var(--gold);margin-top:6px;padding-top:8px;font-weight:600;font-size:1.05rem}
+.totals .bal{font-weight:700;color:var(--navy);font-size:1.15rem}
+/* calendar */
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.cal .dow{text-align:center;font-size:.7rem;color:var(--muted);font-weight:600}
+.day{min-height:62px;background:#fff;border:1px solid var(--line);border-radius:8px;padding:3px;font-size:.7rem;text-align:left;overflow:hidden;display:flex;flex-direction:column;gap:2px}
+.day.off{background:transparent;border-color:transparent}
+.day.today{border-color:var(--gold);box-shadow:inset 0 0 0 1px var(--gold)}
+.day.sel{background:#fff8dc}
+.day.clash{border-color:var(--bad)}
+.day b{font-size:.8rem;color:var(--navy)}
+.dot{border-radius:4px;padding:0 3px;font-size:.62rem;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dot.CONFIRMED{background:var(--gold);color:var(--navy-dd)}
+.dot.QUOTED{background:#fff;border:1px dashed var(--navy-l);color:var(--navy-l)}
+.dot.BLOCKED{background:#8c96a8;color:#fff}.dot.COMPLETED{background:#dfe4ee;color:#44506a}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:.75rem;margin:10px 0}
+/* checklist */
+.prog{height:8px;background:#e6e9ef;border-radius:8px;overflow:hidden;margin-top:6px}
+.prog i{display:block;height:100%;background:linear-gradient(90deg,#b8913f,var(--gold-l))}
+.ck-cat{font:700 1.2rem 'Cormorant Garamond',serif;color:var(--navy);margin:14px 0 4px;padding-bottom:3px;border-bottom:2px solid var(--gold)}
+.ck{display:flex;align-items:flex-start;gap:12px;padding:12px 4px;border-bottom:1px solid var(--line);min-height:52px}
+.ck input{width:26px;height:26px;min-height:0;flex:none;accent-color:var(--navy)}
+.ck.done span{text-decoration:line-through;color:var(--muted)}
+.ck span{flex:1}
+.warn{background:#fff4dc;border:1px solid #f0cf85;color:#7a5200;padding:8px 12px;border-radius:10px;font-size:.84rem;margin:8px 0}
+.pill{background:#fde4e2;color:var(--bad)}
+dialog{border:0;border-radius:16px;padding:18px;width:min(520px,94vw);box-shadow:0 20px 60px rgba(0,0,0,.4)}
+dialog::backdrop{background:rgba(6,14,27,.6)}
+#toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--navy-d);color:#fff;border:1px solid var(--gold);padding:10px 18px;border-radius:30px;font-size:.85rem;z-index:99;max-width:90vw;opacity:0;pointer-events:none;transition:opacity .25s}
+#toast.show{opacity:1}
+@media(min-width:760px){.item{grid-template-columns:140px 1fr 80px 110px 110px}.item .full{grid-column:auto}.day{min-height:92px}.dot{font-size:.7rem}}
+@media(max-width:520px){.grid3{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="login">
+  <form class="card" id="loginForm" autocomplete="off">
+    <img src="assets/logo-gold-md.png" alt="A One">
+    <h1>Admin Login</h1>
+    <input id="pin" type="password" inputmode="numeric" autocomplete="current-password" placeholder="PIN" aria-label="Admin PIN" required maxlength="64">
+    <button class="btn gold" style="width:100%" id="loginBtn">Unlock</button>
+    <p class="err" id="loginErr" role="alert"></p>
+  </form>
+</div>
+
+<!-- APP -->
+<div id="app" hidden>
+  <header class="top">
+    <img src="assets/logo-gold-sm.png" alt="">
+    <b>A One Operations</b>
+    <button class="btn sm line" id="refreshBtn" title="Reload data">&#8635;</button>
+    <button class="btn sm line" id="logoutBtn">Logout</button>
+  </header>
+
+  <main class="wrap">
+    <!-- LEADS -->
+    <section id="tab-leads">
+      <div class="row" style="margin-bottom:10px">
+        <input id="search" type="search" placeholder="Search name, phone or lead ID" style="flex:1">
+      </div>
+      <div class="chips" id="chips"></div>
+      <div id="leadList"></div>
+    </section>
+
+    <!-- QUOTE -->
+    <section id="tab-quote" hidden>
+      <div class="card">
+        <h2 style="color:var(--navy)">Quotation &amp; Invoice Builder</h2>
+        <div class="grid2" style="margin-top:10px">
+          <div><label for="qLead">Lead</label><select id="qLead"></select></div>
+          <div><label for="qPackage">Preset package</label><select id="qPackage"></select></div>
+          <div><label for="qKind">Document</label><select id="qKind"><option value="QUOTE">Quotation</option><option value="INVOICE">Invoice</option></select></div>
+          <div><label for="qValid">Valid until</label><input id="qValid" type="date"></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="row"><h3 style="color:var(--navy);font-size:1.3rem">Line items</h3><span class="spacer"></span><button class="btn sm line" id="addItem">+ Add line</button></div>
+        <div id="itemRows"></div>
+        <datalist id="catList"><option>Mandap / Stage</option><option>Floral</option><option>Lighting / LED</option><option>Entry / Fog</option><option>Transport</option><option>Other</option></datalist>
+      </div>
+      <div class="card">
+        <div class="grid3">
+          <div><label for="qDiscount">Discount (&#8377;)</label><input id="qDiscount" type="number" min="0" step="1" value="0" inputmode="decimal"></div>
+          <div><label for="qAdvPct">Advance %</label><input id="qAdvPct" type="number" min="0" max="100" step="1" value="30" inputmode="decimal"></div>
+          <div><label for="qAdvAmt">Advance paid / due (&#8377;)</label><input id="qAdvAmt" type="number" min="0" step="1" inputmode="decimal"></div>
+        </div>
+        <div class="totals" style="margin-top:14px">
+          <div class="t"><span>Subtotal</span><span id="tSub">&#8377;0</span></div>
+          <div class="t"><span>Discount</span><span id="tDisc">&#8377;0</span></div>
+          <div class="t grand"><span>Total</span><span id="tTotal">&#8377;0</span></div>
+          <div class="t"><span id="tAdvLbl">Advance</span><span id="tAdv">&#8377;0</span></div>
+          <div class="t bal"><span>Balance due</span><span id="tBal">&#8377;0</span></div>
+        </div>
+        <div style="margin-top:12px"><label for="qNotes">Notes / terms (printed on PDF)</label><textarea id="qNotes" placeholder="e.g. Setup 3 hours before event. Prices exclude venue charges."></textarea></div>
+        <div class="row" style="margin-top:14px">
+          <button class="btn gold" id="qSave">Save &amp; Download PDF</button>
+          <button class="btn wa" id="qShare">Save &amp; Share on WhatsApp</button>
+        </div>
+        <p class="err" id="qErr" role="alert"></p>
+      </div>
+      <div class="card" id="qHistoryCard" hidden>
+        <h3 style="color:var(--navy);font-size:1.3rem">Saved documents for this lead</h3>
+        <div id="qHistory"></div>
+      </div>
+    </section>
+
+    <!-- CALENDAR -->
+    <section id="tab-cal" hidden>
+      <div class="card">
+        <div class="row">
+          <button class="btn sm line" id="calPrev" aria-label="Previous month">&#9664;</button>
+          <h2 id="calTitle" style="flex:1;text-align:center;color:var(--navy)"></h2>
+          <button class="btn sm line" id="calNext" aria-label="Next month">&#9654;</button>
+        </div>
+        <div class="legend">
+          <span><span class="dot CONFIRMED">Confirmed</span></span><span><span class="dot QUOTED">Quoted</span></span>
+          <span><span class="dot BLOCKED">Blocked</span></span><span><span class="dot COMPLETED">Done</span></span>
+        </div>
+        <div class="cal" id="calGrid"></div>
+      </div>
+      <div class="card" id="dayCard" hidden>
+        <h3 id="dayTitle" style="color:var(--navy);font-size:1.3rem"></h3>
+        <div id="dayList"></div>
+        <form id="blockForm" class="row" style="margin-top:12px">
+          <input id="blockTitle" placeholder="Block reason (e.g. Vendor holiday)" style="flex:1;min-width:180px">
+          <select id="blockSlot" style="width:auto"><option>Full Day</option><option>Morning</option><option>Evening</option></select>
+          <button class="btn sm">Block date</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- CHECKLIST -->
+    <section id="tab-check" hidden>
+      <div id="ckList"></div>
+      <div id="ckDetail" hidden></div>
+    </section>
+  </main>
+
+  <nav class="tabs" role="tablist" aria-label="Sections">
+    <button role="tab" data-tab="leads" aria-selected="true"><span>&#128101;</span>Leads</button>
+    <button role="tab" data-tab="quote" aria-selected="false"><span>&#128196;</span>Quote</button>
+    <button role="tab" data-tab="cal" aria-selected="false"><span>&#128197;</span>Calendar</button>
+    <button role="tab" data-tab="check" aria-selected="false"><span>&#9989;</span>Checklist</button>
+  </nav>
+</div>
+
+<dialog id="editDlg">
+  <form id="editForm" method="dialog">
+    <h3 style="color:var(--navy);font-size:1.4rem;margin-bottom:10px">Edit lead <span id="editId"></span></h3>
+    <div class="grid2">
+      <div><label for="eName">Name</label><input id="eName" maxlength="60"></div>
+      <div><label for="ePhone">Phone</label><input id="ePhone" inputmode="tel"></div>
+      <div><label for="eDate">Event date</label><input id="eDate" type="date"></div>
+      <div><label for="eSlot">Slot</label><select id="eSlot"><option>Full Day</option><option>Morning</option><option>Evening</option></select></div>
+      <div style="grid-column:1/-1"><label for="eVenue">Venue / City</label><input id="eVenue" maxlength="80"></div>
+      <div style="grid-column:1/-1"><label for="eNotes">Internal notes</label><textarea id="eNotes" maxlength="1000"></textarea></div>
+    </div>
+    <div class="row" style="margin-top:14px;justify-content:space-between">
+      <button type="button" class="btn danger sm" id="eDelete">Delete lead</button>
+      <span class="row"><button type="button" class="btn line sm" id="eCancel">Cancel</button><button class="btn gold sm" id="eSave" value="save">Save</button></span>
+    </div>
+  </form>
+</dialog>
+<div id="toast" role="status"></div>
+
+<script src="config.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>

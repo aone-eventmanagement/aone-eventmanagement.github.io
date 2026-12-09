@@ -1,0 +1,295 @@
+
+/* ---------- Translations ---------- */
+const T={
+hi:{
+ _title:"A One Event & Decoration | पूरी परफेक्शन के साथ",
+ nav_about:"हमारे बारे में",nav_services:"सेवाएं",nav_process:"प्रक्रिया",nav_contact:"संपर्क",nav_book:"अभी बुक करें",
+ hero_eyebrow:"इवेंट मैनेजमेंट और डेकोरेशन",hero_script:"हर जश्न,",hero_title:"पूरी परफेक्शन के साथ",
+ hero_text:"भव्य शादी के मंडप से लेकर खास रूम सरप्राइज़ तक, हम ऐसे जश्न सजाते हैं जो दिल से जुड़े हों, देखने में शानदार हों और हमेशा यादों में बसे रहें।",
+ hero_cta1:"अपना इवेंट प्लान करें",hero_cta2:"सेवाएं देखें",
+ b1:"डेकोर सेवाएं",b2b:"कस्टम",b2:"थीम और डिज़ाइन",b3b:"समय पर",b3:"हर बार सेटअप",
+ about_welcome:"स्वागत है",about_tag:"आपकी पसंद का डेकोर",about_eyebrow:"हमारे बारे में",
+ about_title:"जहाँ हर जश्न बनता है एक मास्टरपीस",
+ about_p1:"A One Event & Decoration में हम मानते हैं कि हर मौके की अपनी एक कहानी होती है, जिसे खूबसूरती से सजाना चाहिए। चाहे शादी की भव्यता हो या जन्मदिन की खुशी, हम आपके विचारों को शानदार और यादगार सजावट में बदलते हैं।",
+ about_p2:"हमारी टीम रचनात्मकता और सही प्लानिंग के साथ हर फूल, कपड़े और लाइट का ध्यान रखती है, ताकि आप बस अपनों के साथ इस पल का आनंद ले सकें।",
+ f1t:"खास डिज़ाइन",f1d:"आपकी पसंद और सोच के अनुसार थीम।",f2t:"समय पर सेटअप",f2d:"मेहमानों के आने से पहले सब कुछ तैयार।",
+ f3t:"हर बारीकी पर ध्यान",f3d:"प्रीमियम सामग्री और बेहतरीन फिनिश।",f4t:"बेफिक्र सेवा",f4d:"आइडिया से जश्न तक एक ही टीम।",
+ about_cta:"हमारी टीम से बात करें",
+ svc_eyebrow:"हम क्या करते हैं",svc_title:"हमारी खास सेवाएं",svc_text:"हर रस्म, हर खास मौके और हर जश्न के लिए सोच-समझकर बनाया गया डेकोर।",
+ s1:"शादी डेकोरेशन",d1:"आपके खास दिन के लिए भव्य मंडप, स्टेज बैकड्रॉप और फूलों से सजे प्रवेश द्वार।",
+ s2:"सगाई (रिंग सेरेमनी)",d2:"सगाई के खास पल के लिए शानदार और सुंदर सजावट।",
+ s3:"हल्दी डेकोरेशन",d3:"रंग, खुशी और परंपरा से भरी गेंदे के फूलों की थीम।",
+ s4:"श्रीमंत (गोद भराई) डेकोरेशन",d4:"नए सफर के आशीर्वाद के लिए सुंदर गोद भराई डेकोर।",
+ s5:"कपल एंट्री",d5:"लाइट, फॉग और फूलों के रास्ते के साथ यादगार भव्य एंट्री।",
+ s6:"रूम डेकोरेशन",d6:"पंखुड़ियों, मोमबत्तियों और गुब्बारों से रोमांटिक रूम सरप्राइज़।",
+ s7:"जन्मदिन डेकोरेशन",d7:"बच्चों और बड़ों के लिए मज़ेदार थीम वाली बर्थडे सजावट।",
+ s8:"ओपनिंग डेकोरेशन",d8:"दुकान, ऑफिस और नए घर के भव्य उद्घाटन के लिए।",
+ s9:"सभी इवेंट ऑर्डर",d9:"कोई भी जश्न, छोटा या बड़ा। अपना आइडिया बताइए, हम उसे साकार करेंगे।",
+ proc_eyebrow:"हम कैसे काम करते हैं",proc_title:"आइडिया से जश्न तक",proc_text:"पहली कॉल से आखिरी फोटो तक एक आसान और साफ़ प्रक्रिया, ताकि आप बेफिक्र रहें।",
+ p1t:"बातचीत",p1d:"अपना मौका, तारीख, जगह और मनचाहा लुक हमें बताइए।",p2t:"डिज़ाइन",p2d:"हम आपके लिए थीम, रंग और डेकोर प्लान तैयार करते हैं।",
+ p3t:"सेटअप",p3d:"हमारी टीम समय पर पहुँचकर सब कुछ ध्यान से सजाती है।",p4t:"जश्न मनाइए",p4d:"आप पल का आनंद लीजिए, बाकी हम संभालेंगे।",
+ occ_eyebrow:"हमारे बनाए पल",occ_title:"हर खास मौके के लिए डेकोर",
+ o1big:"शादियाँ",o1s:"मंडप · स्टेज · एंट्री",o1h:"आपके हमेशा के साथ की शुरुआत",o2s:"रस्में",o2h:"हल्दी और मेहंदी",
+ o3s:"सगाई",o3h:"रिंग सेरेमनी",o4s:"सरप्राइज़",o4h:"रूम और बर्थडे",o5s:"बिज़नेस",o5h:"भव्य उद्घाटन",
+ cta_script:"चलिए इसे यादगार बनाएं",cta_title:"जश्न की तैयारी कर रहे हैं?",
+ cta_text:"अपने इवेंट के बारे में बताइए, हम ऐसा डेकोर तैयार करेंगे जिसकी चर्चा आपके मेहमान सालों तक करेंगे।",cta_call:"अभी कॉल करें",cta_wa:"WhatsApp करें",
+ ct_eyebrow:"संपर्क करें",ct_title:"अपनी तारीख बुक करें",ct_text:"अपने इवेंट की जानकारी भेजिए, हम आइडिया और कीमत के साथ आपसे संपर्क करेंगे।",
+ info_title:"संपर्क जानकारी",info_text:"कॉल करें, WhatsApp करें या हमसे मिलें। आपके जश्न के बारे में सुनकर हमें खुशी होगी।",
+ lbl_phone:"फ़ोन",lbl_insta:"इंस्टाग्राम",lbl_email:"ईमेल",lbl_addr:"पता",addr:"घांची ढाल, धोलका - 382225",
+ form_title:"पूछताछ फॉर्म",form_text:"जानकारी भरें और सीधे WhatsApp पर हमें भेजें।",
+ fl_name:"आपका नाम",ph_name:"पूरा नाम",fl_phone:"फ़ोन नंबर",ph_phone:"10 अंकों का मोबाइल नंबर",fl_event:"इवेंट का प्रकार",
+ opt_select:"इवेंट चुनें",opt_other:"अन्य इवेंट",fl_date:"इवेंट की तारीख",fl_venue:"जगह / शहर",ph_venue:"इवेंट कहाँ है?",
+ fl_msg:"संदेश",ph_msg:"अपनी थीम, रंग या आइडिया बताइए",form_btn:"WhatsApp पर पूछताछ भेजें",
+ ok_sent:"धन्यवाद! आपकी जानकारी के साथ WhatsApp खुल गया है। बस Send दबाइए, हम जल्द जवाब देंगे।",
+ err_name:"कृपया अपना नाम लिखें",err_phone:"कृपया सही मोबाइल नंबर लिखें",err_event:"कृपया इवेंट चुनें",
+ foot_text:"शादी, रस्मों और हर जश्न के लिए शानदार सजावट। पूरी परफेक्शन के साथ।",foot_services:"सेवाएं",foot_links:"ज़रूरी लिंक",
+ copy:"सर्वाधिकार सुरक्षित।",mb_call:"कॉल",mb_enq:"पूछताछ",fl_guests:"अनुमानित मेहमान / बजट",ph_guests:"जैसे 300 मेहमान / ₹1-2 लाख",fl_phone:"फ़ोन नंबर (WhatsApp)",fl_msg:"नोट्स",form_text:"अपने इवेंट की जानकारी भेजें। हम तारीख की उपलब्धता देखकर WhatsApp पर जवाब देंगे।",form_btn:"पूछताछ भेजें",cf_title:"पूछताछ मिल गई",cf_text:"आपका रेफरेंस नंबर:",cf_small:"कृपया यह नंबर संभालकर रखें। हमारी टीम को सूचना मिल गई है और जल्द संपर्क करेगी।",cf_wa:"WhatsApp पर जारी रखें",cf_brochure:"सर्विस लुकबुक डाउनलोड करें",cf_new:"नई पूछताछ",av_ok:"उपलब्ध",av_lim:"ज़्यादा मांग / सीमित स्लॉट",av_chk:"जाँच हो रही है...",av_err:"उपलब्धता अभी जाँची नहीं जा सकी",sending:"भेज रहे हैं...",err_send:"भेजा नहीं जा सका। कृपया WhatsApp या कॉल करें।",pdf_wait:"तैयार हो रहा है..."
+},
+gu:{
+ _title:"A One Event & Decoration | સંપૂર્ણ પરફેક્શન સાથે",
+ nav_about:"અમારા વિશે",nav_services:"સેવાઓ",nav_process:"પ્રક્રિયા",nav_contact:"સંપર્ક",nav_book:"હમણાં બુક કરો",
+ hero_eyebrow:"ઇવેન્ટ મેનેજમેન્ટ અને ડેકોરેશન",hero_script:"દરેક ઉજવણી,",hero_title:"સંપૂર્ણ પરફેક્શન સાથે",
+ hero_text:"ભવ્ય લગ્ન મંડપથી લઈને ખાસ રૂમ સરપ્રાઇઝ સુધી, અમે એવી ઉજવણી સજાવીએ છીએ જે દિલથી જોડાયેલી હોય, જોવામાં શાનદાર હોય અને હંમેશા યાદોમાં રહે.",
+ hero_cta1:"તમારો ઇવેન્ટ પ્લાન કરો",hero_cta2:"સેવાઓ જુઓ",
+ b1:"ડેકોર સેવાઓ",b2b:"કસ્ટમ",b2:"થીમ અને ડિઝાઇન",b3b:"સમયસર",b3:"દર વખતે સેટઅપ",
+ about_welcome:"આપનું સ્વાગત છે",about_tag:"તમારી પસંદનું ડેકોર",about_eyebrow:"અમારા વિશે",
+ about_title:"જ્યાં દરેક ઉજવણી બને છે એક માસ્ટરપીસ",
+ about_p1:"A One Event & Decoration માં અમે માનીએ છીએ કે દરેક પ્રસંગની પોતાની એક વાર્તા હોય છે, જેને સુંદર રીતે સજાવવી જોઈએ. લગ્નની ભવ્યતા હોય કે જન્મદિવસની ખુશી, અમે તમારા વિચારોને શાનદાર અને યાદગાર સજાવટમાં બદલીએ છીએ.",
+ about_p2:"અમારી ટીમ સર્જનાત્મકતા અને યોગ્ય પ્લાનિંગ સાથે દરેક ફૂલ, કાપડ અને લાઇટનું ધ્યાન રાખે છે, જેથી તમે ફક્ત તમારા પ્રિયજનો સાથે આ પળનો આનંદ માણી શકો.",
+ f1t:"ખાસ ડિઝાઇન",f1d:"તમારી પસંદ અને વિચાર મુજબ થીમ.",f2t:"સમયસર સેટઅપ",f2d:"મહેમાનો આવે તે પહેલાં બધું તૈયાર.",
+ f3t:"દરેક બારીકાઈ પર ધ્યાન",f3d:"પ્રીમિયમ સામગ્રી અને શ્રેષ્ઠ ફિનિશ.",f4t:"નિશ્ચિંત સેવા",f4d:"આઇડિયાથી ઉજવણી સુધી એક જ ટીમ.",
+ about_cta:"અમારી ટીમ સાથે વાત કરો",
+ svc_eyebrow:"અમે શું કરીએ છીએ",svc_title:"અમારી ખાસ સેવાઓ",svc_text:"દરેક વિધિ, દરેક ખાસ પ્રસંગ અને દરેક ઉજવણી માટે વિચારપૂર્વક બનાવેલું ડેકોર.",
+ s1:"લગ્ન ડેકોરેશન",d1:"તમારા ખાસ દિવસ માટે ભવ્ય મંડપ, સ્ટેજ બેકડ્રોપ અને ફૂલોથી સજાવેલા પ્રવેશદ્વાર.",
+ s2:"સગાઈ (રિંગ સેરેમની)",d2:"સગાઈની ખાસ પળ માટે શાનદાર અને સુંદર સજાવટ.",
+ s3:"હલ્દી ડેકોરેશન",d3:"રંગ, ખુશી અને પરંપરાથી ભરેલી ગલગોટાના ફૂલોની થીમ.",
+ s4:"શ્રીમંત ડેકોરેશન",d4:"નવી સફરના આશીર્વાદ માટે સુંદર શ્રીમંત ડેકોર.",
+ s5:"કપલ એન્ટ્રી",d5:"લાઇટ, ફોગ અને ફૂલોના રસ્તા સાથે યાદગાર ભવ્ય એન્ટ્રી.",
+ s6:"રૂમ ડેકોરેશન",d6:"પાંખડીઓ, મીણબત્તીઓ અને ફુગ્ગાઓથી રોમેન્ટિક રૂમ સરપ્રાઇઝ.",
+ s7:"જન્મદિવસ ડેકોરેશન",d7:"બાળકો અને મોટાઓ માટે મજેદાર થીમવાળી બર્થડે સજાવટ.",
+ s8:"ઓપનિંગ ડેકોરેશન",d8:"દુકાન, ઓફિસ અને નવા ઘરના ભવ્ય ઉદ્ઘાટન માટે.",
+ s9:"બધા ઇવેન્ટ ઓર્ડર",d9:"કોઈપણ ઉજવણી, નાની કે મોટી. તમારો આઇડિયા કહો, અમે તેને સાકાર કરીશું.",
+ proc_eyebrow:"અમે કેવી રીતે કામ કરીએ છીએ",proc_title:"આઇડિયાથી ઉજવણી સુધી",proc_text:"પહેલા કોલથી છેલ્લા ફોટા સુધી એક સરળ અને સ્પષ્ટ પ્રક્રિયા, જેથી તમે નિશ્ચિંત રહો.",
+ p1t:"ચર્ચા",p1d:"તમારો પ્રસંગ, તારીખ, સ્થળ અને મનગમતો લુક અમને જણાવો.",p2t:"ડિઝાઇન",p2d:"અમે તમારા માટે થીમ, રંગો અને ડેકોર પ્લાન તૈયાર કરીએ છીએ.",
+ p3t:"સેટઅપ",p3d:"અમારી ટીમ સમયસર પહોંચીને બધું કાળજીપૂર્વક સજાવે છે.",p4t:"ઉજવણી કરો",p4d:"તમે પળનો આનંદ માણો, બાકીનું અમે સંભાળીશું.",
+ occ_eyebrow:"અમે બનાવેલી પળો",occ_title:"દરેક ખાસ પ્રસંગ માટે ડેકોર",
+ o1big:"લગ્ન",o1s:"મંડપ · સ્ટેજ · એન્ટ્રી",o1h:"તમારા કાયમના સાથની શરૂઆત",o2s:"વિધિઓ",o2h:"હલ્દી અને મહેંદી",
+ o3s:"સગાઈ",o3h:"રિંગ સેરેમની",o4s:"સરપ્રાઇઝ",o4h:"રૂમ અને બર્થડે",o5s:"બિઝનેસ",o5h:"ભવ્ય ઉદ્ઘાટન",
+ cta_script:"ચાલો તેને યાદગાર બનાવીએ",cta_title:"ઉજવણીની તૈયારી કરી રહ્યા છો?",
+ cta_text:"તમારા ઇવેન્ટ વિશે જણાવો, અમે એવું ડેકોર તૈયાર કરીશું જેની ચર્ચા તમારા મહેમાનો વર્ષો સુધી કરશે.",cta_call:"હમણાં કૉલ કરો",cta_wa:"WhatsApp કરો",
+ ct_eyebrow:"સંપર્ક કરો",ct_title:"તમારી તારીખ બુક કરો",ct_text:"તમારા ઇવેન્ટની માહિતી મોકલો, અમે આઇડિયા અને કિંમત સાથે તમારો સંપર્ક કરીશું.",
+ info_title:"સંપર્ક માહિતી",info_text:"કૉલ કરો, WhatsApp કરો અથવા અમને મળો. તમારી ઉજવણી વિશે સાંભળીને અમને આનંદ થશે.",
+ lbl_phone:"ફોન",lbl_insta:"ઇન્સ્ટાગ્રામ",lbl_email:"ઈમેલ",lbl_addr:"સરનામું",addr:"ઘાંચી ઢાળ, ધોળકા - 382225",
+ form_title:"પૂછપરછ ફોર્મ",form_text:"વિગતો ભરો અને સીધી WhatsApp પર અમને મોકલો.",
+ fl_name:"તમારું નામ",ph_name:"પૂરું નામ",fl_phone:"ફોન નંબર",ph_phone:"10 અંકનો મોબાઇલ નંબર",fl_event:"ઇવેન્ટનો પ્રકાર",
+ opt_select:"ઇવેન્ટ પસંદ કરો",opt_other:"અન્ય ઇવેન્ટ",fl_date:"ઇવેન્ટની તારીખ",fl_venue:"સ્થળ / શહેર",ph_venue:"ઇવેન્ટ ક્યાં છે?",
+ fl_msg:"સંદેશ",ph_msg:"તમારી થીમ, રંગો કે આઇડિયા જણાવો",form_btn:"WhatsApp પર પૂછપરછ મોકલો",
+ ok_sent:"આભાર! તમારી વિગતો સાથે WhatsApp ખુલી ગયું છે. ફક્ત Send દબાવો, અમે જલ્દી જવાબ આપીશું.",
+ err_name:"કૃપા કરીને તમારું નામ લખો",err_phone:"કૃપા કરીને સાચો મોબાઇલ નંબર લખો",err_event:"કૃપા કરીને ઇવેન્ટ પસંદ કરો",
+ foot_text:"લગ્ન, વિધિઓ અને દરેક ઉજવણી માટે શાનદાર સજાવટ. સંપૂર્ણ પરફેક્શન સાથે.",foot_services:"સેવાઓ",foot_links:"ઉપયોગી લિંક્સ",
+ copy:"સર્વાધિકાર સુરક્ષિત.",mb_call:"કૉલ",mb_enq:"પૂછપરછ",fl_guests:"અંદાજિત મહેમાન / બજેટ",ph_guests:"દા.ત. 300 મહેમાન / ₹1-2 લાખ",fl_phone:"ફોન નંબર (WhatsApp)",fl_msg:"નોંધ",form_text:"તમારા ઇવેન્ટની માહિતી મોકલો. અમે તારીખની ઉપલબ્ધતા જોઈને WhatsApp પર જવાબ આપીશું.",form_btn:"પૂછપરછ મોકલો",cf_title:"પૂછપરછ મળી ગઈ",cf_text:"તમારો રેફરન્સ નંબર:",cf_small:"કૃપા કરીને આ નંબર સાચવી રાખો. અમારી ટીમને જાણ થઈ ગઈ છે અને જલ્દી સંપર્ક કરશે.",cf_wa:"WhatsApp પર ચાલુ રાખો",cf_brochure:"સર્વિસ લુકબુક ડાઉનલોડ કરો",cf_new:"નવી પૂછપરછ",av_ok:"ઉપલબ્ધ",av_lim:"વધુ માંગ / મર્યાદિત સ્લોટ",av_chk:"તપાસ ચાલુ છે...",av_err:"ઉપલબ્ધતા હમણાં તપાસી શકાઈ નથી",sending:"મોકલી રહ્યા છીએ...",err_send:"મોકલી શકાયું નથી. કૃપા કરીને WhatsApp અથવા કૉલ કરો.",pdf_wait:"તૈયાર થઈ રહ્યું છે..."
+}};
+const EN_EXTRA={_title:document.title,err_name:"Please enter your name",err_phone:"Please enter a valid mobile number",err_event:"Please select an event",av_ok:"Available",av_lim:"High Demand / Limited Slots",av_chk:"Checking...",av_err:"Could not check availability right now",sending:"Sending...",err_send:"Could not send. Please WhatsApp or call us.",pdf_wait:"Preparing..."};
+
+/* Remember the English text already in the page */
+document.querySelectorAll('[data-i18n]').forEach(el=>el.dataset.en=el.innerHTML);
+document.querySelectorAll('[data-i18n-ph]').forEach(el=>el.dataset.enPh=el.placeholder);
+
+let LANG='en';
+const t=k=>(LANG!=='en'&&T[LANG][k])||EN_EXTRA[k]||k;
+function setLang(lang){
+  if(!['en','hi','gu'].includes(lang))lang='en';
+  LANG=lang;
+  document.documentElement.lang=lang;
+  const d=T[lang]||{};
+  document.querySelectorAll('[data-i18n]').forEach(el=>{
+    const v=lang==='en'?el.dataset.en:d[el.dataset.i18n];
+    if(v!==undefined)el.innerHTML=lang==='en'?v:v.replace(/&(?!amp;)/g,'&amp;');
+  });
+  document.querySelectorAll('[data-i18n-ph]').forEach(el=>{
+    el.placeholder=lang==='en'?el.dataset.enPh:(d[el.dataset.i18nPh]||el.dataset.enPh);
+  });
+  document.title=t('_title');
+  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang));
+  try{localStorage.setItem('aone-lang',lang)}catch(e){}
+}
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+const urlLang=new URLSearchParams(location.search).get('lang');
+let saved=null;try{saved=localStorage.getItem('aone-lang')}catch(e){}
+setLang(urlLang||saved||'en');
+
+/* ---------- Header & mobile menu ---------- */
+const header=document.getElementById('top');
+const onScroll=()=>header.classList.toggle('scrolled',window.scrollY>40);
+window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+const menuBtn=document.getElementById('menuBtn');
+const toggleMenu=open=>{document.body.classList.toggle('menu-open',open);menuBtn.setAttribute('aria-expanded',open)};
+menuBtn.addEventListener('click',()=>toggleMenu(!document.body.classList.contains('menu-open')));
+document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>toggleMenu(false)));
+document.addEventListener('click',e=>{if(document.body.classList.contains('menu-open')&&!e.target.closest('#nav,#menuBtn'))toggleMenu(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')toggleMenu(false)});
+
+/* ---------- Hero sparkles ---------- */
+const sp=document.getElementById('sparkles');
+const count=window.innerWidth<760?14:26;
+for(let i=0;i<count;i++){const s=document.createElement('span');s.style.left=Math.random()*100+'%';
+  s.style.animationDuration=(9+Math.random()*12)+'s';s.style.animationDelay=(Math.random()*12)+'s';
+  const z=2+Math.random()*5;s.style.width=s.style.height=z+'px';sp.appendChild(s);}
+
+/* ---------- Reveal on scroll ---------- */
+if('IntersectionObserver' in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target);}}),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+}else document.querySelectorAll('.reveal').forEach(el=>el.classList.add('show'));
+
+/* ---------- Enquiry form -> Cloudflare Worker API ---------- */
+const CFG=window.AONE||{};
+const API=(CFG.API_BASE||'').replace(/\/$/,'');
+const WA=CFG.WA_NUMBER||'918487926923';
+const g=id=>document.getElementById(id);
+const v=id=>g(id).value.trim();
+const fDate=g('fDate');
+const todayLocal=()=>{const d=new Date();d.setMinutes(d.getMinutes()-d.getTimezoneOffset());return d.toISOString().slice(0,10)};
+fDate.min=todayLocal();
+
+const rules={fName:x=>x.length>1,fPhone:x=>/^\+?[0-9 ]{10,15}$/.test(x)&&x.replace(/\D/g,'').length>=10,fEvent:x=>x.length>0};
+function check(id){
+  const ok=rules[id](v(id));
+  g(id).closest('.field').classList.toggle('invalid',!ok);
+  g(id).setAttribute('aria-invalid',!ok);
+  if(!ok)g(id).setAttribute('aria-describedby',id+'Err');else g(id).removeAttribute('aria-describedby');
+  return ok;
+}
+Object.keys(rules).forEach(id=>{
+  const ev=g(id).tagName==='SELECT'?'change':'input';
+  g(id).addEventListener(ev,()=>{if(g(id).closest('.field').classList.contains('invalid'))check(id)});
+});
+
+async function api(path,opts){
+  if(!API||API.includes('YOUR-SUBDOMAIN'))throw new Error('API not configured');
+  const ctl=new AbortController();const to=setTimeout(()=>ctl.abort(),15000);
+  try{
+    const r=await fetch(API+path,{...opts,signal:ctl.signal,headers:{'Content-Type':'application/json'}});
+    const data=await r.json().catch(()=>({}));
+    if(!r.ok)throw Object.assign(new Error(data.error||('HTTP '+r.status)),{status:r.status});
+    return data;
+  }finally{clearTimeout(to)}
+}
+
+/* Live availability */
+const availBox=g('availBox');
+let availSeq=0,availTimer=null,availState=null;
+function showAvail(state){
+  availState=state;
+  availBox.className='avail';
+  if(!state){availBox.textContent='';return}
+  const map={ok:['show ok','av_ok','\u2713 '],limited:['show limited','av_lim','\u26A0 '],wait:['show wait','av_chk',''],err:['show wait','av_err','']};
+  const m=map[state];availBox.className='avail '+m[0];availBox.textContent=m[2]+t(m[1]);
+}
+async function checkAvailability(){
+  const d=fDate.value;
+  if(!d||d<fDate.min){showAvail(null);return}
+  const seq=++availSeq;showAvail('wait');
+  try{
+    const r=await api('/api/availability?date='+encodeURIComponent(d));
+    if(seq!==availSeq)return;
+    showAvail(r.status==='available'?'ok':'limited');
+  }catch(e){if(seq===availSeq)showAvail('err')}
+}
+fDate.addEventListener('change',()=>{clearTimeout(availTimer);availTimer=setTimeout(checkAvailability,250)});
+/* keep the badge text in the active language */
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>{if(availState)showAvail(availState)}));
+
+/* Submit */
+let lastLead=null;
+function waLink(text){return 'https://wa.me/'+WA+'?text='+encodeURIComponent(text)}
+function leadMessage(p,id){
+  const L=['Hello A One Event & Decoration,','I just submitted an enquiry on your website.','',
+    id?'Lead ID: '+id:null,'Name: '+p.name,'Event: '+p.event_type,
+    p.event_date?'Date: '+p.event_date:null,p.venue?'Venue: '+p.venue:null,
+    p.guests_budget?'Guests / Budget: '+p.guests_budget:null,p.notes?'Notes: '+p.notes:null,
+    '','Please confirm availability and share a quote. Thank you!'];
+  return L.filter(x=>x!==null).join('\n');
+}
+const form=g('bookForm');
+form.addEventListener('submit',async e=>{
+  e.preventDefault();
+  const errBox=g('formErr');errBox.classList.remove('show');
+  const bad=Object.keys(rules).filter(id=>!check(id));
+  if(bad.length){g(bad[0]).focus();return}
+  const payload={name:v('fName'),phone:v('fPhone'),event_type:v('fEvent'),event_date:v('fDate')||null,
+    venue:v('fVenue')||null,guests_budget:v('fGuests')||null,notes:v('fMsg')||null,lang:LANG,website:g('fWebsite').value};
+  const btn=g('submitBtn');btn.disabled=true;const label=btn.querySelector('span');const old=label.textContent;label.textContent=t('sending');
+  try{
+    const r=await api('/api/leads',{method:'POST',body:JSON.stringify(payload)});
+    lastLead={id:r.lead_id,payload};
+    g('cfLeadId').textContent=r.lead_id;
+    g('cfWa').href=waLink(leadMessage(payload,r.lead_id));
+    form.hidden=true;g('confirmBox').hidden=false;
+    g('confirmBox').scrollIntoView({behavior:'smooth',block:'center'});
+  }catch(err){
+    const fallback=waLink(leadMessage(payload,null));
+    errBox.innerHTML='';
+    errBox.append(document.createTextNode(err.status&&err.status<500?err.message+' ':t('err_send')+' '));
+    const a=document.createElement('a');a.href=fallback;a.target='_blank';a.rel='noopener';a.textContent='WhatsApp';a.style.textDecoration='underline';
+    errBox.append(a);errBox.classList.add('show');
+  }finally{btn.disabled=false;label.textContent=old}
+});
+g('cfNew').addEventListener('click',()=>{form.reset();showAvail(null);form.hidden=false;g('confirmBox').hidden=true;form.scrollIntoView({behavior:'smooth',block:'start'})});
+
+/* ---------- Service Lookbook PDF (client side, free) ---------- */
+function loadScript(src){return new Promise((res,rej)=>{const s=document.createElement('script');s.src=src;s.onload=res;s.onerror=()=>rej(new Error('load '+src));document.head.appendChild(s)})}
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const tx=k=>{if(LANG!=='en')return t(k);const el=document.querySelector('[data-i18n="'+k+'"]');return el?el.dataset.en:k};
+async function downloadLookbook(){
+  const btn=g('cfBrochure');const label=btn.querySelector('span');const old=label.textContent;
+  btn.disabled=true;label.textContent=t('pdf_wait');
+  try{
+    if(!window.html2pdf)await loadScript('https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js');
+    const gold='#D4AF37',navy='#0A1628';
+    const rows=[1,2,3,4,5,6,7,8,9].map(i=>`<div style="display:flex;gap:14px;padding:13px 0;border-bottom:1px solid rgba(212,175,55,.3)">
+      <div style="font:700 26px 'Cormorant Garamond',serif;color:${gold};width:44px">0${i}</div>
+      <div><div style="font:700 19px 'Cormorant Garamond','Noto Serif Devanagari','Noto Serif Gujarati',serif;color:#fff">${esc(tx('s'+i))}</div>
+      <div style="font:300 12px Poppins,'Noto Sans Gujarati',sans-serif;color:#c3cde0;line-height:1.5;margin-top:2px">${esc(tx('d'+i))}</div></div></div>`).join('');
+    const phones=(CFG.PHONES||[]).map(esc).join(' &nbsp;|&nbsp; ');
+    const root=document.createElement('div');
+    root.style.cssText='position:fixed;left:-10000px;top:0;width:794px;';
+    root.innerHTML=`
+    <div style="width:794px;height:1120px;background:radial-gradient(circle at 50% 35%,#1B3560,${navy} 70%);color:#fff;text-align:center;box-sizing:border-box;padding:90px 60px;border:14px solid ${navy};outline:2px solid ${gold};outline-offset:-30px;page-break-after:always">
+      <img src="assets/logo-gold-md.png" style="width:420px;margin:60px auto 30px;display:block">
+      <div style="font:600 14px Poppins,sans-serif;letter-spacing:8px;color:${gold}">CURATED TO PERFECTION</div>
+      <div style="width:120px;height:2px;background:${gold};margin:40px auto"></div>
+      <div style="font:700 46px 'Cormorant Garamond',serif">Service Lookbook</div>
+      <div style="font:300 15px Poppins,sans-serif;color:#c3cde0;margin-top:14px">Weddings &middot; Ceremonies &middot; Celebrations</div>
+      <div style="margin-top:210px;font:400 13px Poppins,sans-serif;color:${gold}">${esc(CFG.ADDRESS||'')}</div>
+    </div>
+    <div style="width:794px;height:1120px;background:${navy};color:#fff;box-sizing:border-box;padding:60px 56px;border:14px solid ${navy};outline:2px solid ${gold};outline-offset:-30px">
+      <div style="font:700 36px 'Cormorant Garamond','Noto Serif Devanagari','Noto Serif Gujarati',serif;color:${gold};text-align:center">${esc(tx('svc_title'))}</div>
+      <div style="margin-top:14px">${rows}</div>
+      <div style="margin-top:26px;text-align:center;font:400 12.5px Poppins,sans-serif;color:#F3E5AB;line-height:1.9">
+        ${phones}<br>${esc(CFG.EMAIL||'')} &nbsp;|&nbsp; Instagram ${esc(CFG.INSTAGRAM||'')}
+        ${lastLead?'<br>Your Lead ID: <b style="color:#fff">'+esc(lastLead.id)+'</b>':''}
+      </div>
+    </div>`;
+    document.body.appendChild(root);
+    try{
+      if(document.fonts&&document.fonts.ready)await document.fonts.ready;
+      await window.html2pdf().set({margin:0,filename:'A-One-Service-Lookbook.pdf',image:{type:'jpeg',quality:.95},
+        html2canvas:{scale:2,useCORS:true,backgroundColor:navy},jsPDF:{unit:'px',format:[794,1123],hotfixes:['px_scaling'],orientation:'portrait'},
+        pagebreak:{mode:['css']}}).from(root).save();
+    }finally{root.remove()}
+  }catch(e){
+    alert('Could not create the PDF. Please check your internet connection and try again.');
+  }finally{btn.disabled=false;label.textContent=old}
+}
+g('cfBrochure').addEventListener('click',downloadLookbook);
+
+/* ---------- Highlight current section in menu ---------- */
+if('IntersectionObserver' in window){
+  const links={};document.querySelectorAll('#nav a:not(.btn)').forEach(a=>links[a.getAttribute('href').slice(1)]=a);
+  const spy=new IntersectionObserver(es=>es.forEach(e=>{
+    if(e.isIntersecting){Object.values(links).forEach(a=>a.classList.remove('active'));links[e.target.id]&&links[e.target.id].classList.add('active');}
+  }),{rootMargin:'-45% 0px -50% 0px'});
+  ['home','about','services','process','contact'].forEach(id=>{const s=document.getElementById(id);s&&spy.observe(s)});
+}
+document.getElementById('year').textContent=new Date().getFullYear();

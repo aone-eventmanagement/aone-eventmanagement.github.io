@@ -43,7 +43,7 @@ hi:{
  ok_sent:"धन्यवाद! आपकी जानकारी के साथ WhatsApp खुल गया है। बस Send दबाइए, हम जल्द जवाब देंगे।",
  err_name:"कृपया अपना नाम लिखें",err_phone:"कृपया सही मोबाइल नंबर लिखें",err_event:"कृपया इवेंट चुनें",
  foot_text:"शादी, रस्मों और हर जश्न के लिए शानदार सजावट। पूरी परफेक्शन के साथ।",foot_services:"सेवाएं",foot_links:"ज़रूरी लिंक",
- copy:"सर्वाधिकार सुरक्षित।",mb_call:"कॉल",mb_enq:"पूछताछ",fl_guests:"अनुमानित मेहमान / बजट",ph_guests:"जैसे 300 मेहमान / ₹1-2 लाख",fl_phone:"फ़ोन नंबर (WhatsApp)",fl_msg:"नोट्स",form_text:"अपने इवेंट की जानकारी भेजें। हम तारीख की उपलब्धता देखकर WhatsApp पर जवाब देंगे।",form_btn:"पूछताछ भेजें",cf_title:"पूछताछ मिल गई",cf_text:"आपका रेफरेंस नंबर:",cf_small:"कृपया यह नंबर संभालकर रखें। हमारी टीम को सूचना मिल गई है और जल्द संपर्क करेगी।",cf_wa:"WhatsApp पर जारी रखें",cf_brochure:"सर्विस लुकबुक डाउनलोड करें",cf_new:"नई पूछताछ",av_ok:"उपलब्ध",av_lim:"ज़्यादा मांग / सीमित स्लॉट",av_chk:"जाँच हो रही है...",av_err:"उपलब्धता अभी जाँची नहीं जा सकी",sending:"भेज रहे हैं...",err_send:"भेजा नहीं जा सका। कृपया WhatsApp या कॉल करें।",pdf_wait:"तैयार हो रहा है...",nav_packages:"पैकेज",nav_track:"बुकिंग ट्रैक करें",pk_eyebrow:"पैकेज एक्सप्लोरर",pk_title:"अपना परफेक्ट पैकेज चुनें",pk_text:"अपना इवेंट और टियर चुनें और तुरंत शुरुआती कीमत देखें। फाइनल कोटेशन मुफ़्त परामर्श के बाद बनता है।",pk_step1:"1. अपना इवेंट चुनें",pk_step2:"2. अपना टियर चुनें",tr_eyebrow:"क्लाइंट कॉर्नर",tr_title:"मेरी बुकिंग ट्रैक करें",tr_text:"आपको मिला Lead ID और अपना फ़ोन नंबर डालकर बुकिंग की स्थिति देखें।",tr_id:"Lead ID",tr_phone:"फ़ोन नंबर",tr_btn:"स्थिति देखें",cf_track:"मेरी बुकिंग ट्रैक करें",pk_from:"शुरुआती कीमत",pk_note:"यह अनुमानित शुरुआती कीमत है। फाइनल कोटेशन मुफ़्त परामर्श के बाद मिलेगा।",pk_cta:"इस पैकेज के साथ पूछताछ करें",pk_none:"पैकेज अभी उपलब्ध नहीं हैं। कृपया पूछताछ भेजें, हम विकल्प बताएंगे।",pk_chip:"चुना गया पैकेज:",tier_Silver:"सिल्वर",tier_Gold:"गोल्ड",tier_Royal:"रॉयल",td_Silver:"एसेंशियल",td_Gold:"प्रीमियम",td_Royal:"लक्ज़री",tr_s0:"पूछताछ मिली",tr_s1:"कोटेशन भेजा गया",tr_s2:"तारीख पक्की",tr_s3:"सेटअप तय",tr_m0:"आपकी पूछताछ मिल गई है। हमारी टीम जल्द संपर्क करेगी।",tr_m1:"आपका कोटेशन साझा हो चुका है। तारीख पक्की करने के लिए हमसे बात करें।",tr_m2:"आपकी तारीख पक्की है। सेटअप से कुछ दिन पहले हम समय की पुष्टि करेंगे।",tr_m3:"सेटअप की तैयारी चल रही है। हमारी टीम समय पर पहुँचेगी।",tr_done:"आपका इवेंट पूरा हो गया। हमें चुनने के लिए धन्यवाद!",tr_closed:"यह पूछताछ बंद कर दी गई है। नई योजना हो तो हमसे संपर्क करें।",tr_err:"इस Lead ID और फ़ोन नंबर से कोई बुकिंग नहीं मिली।",tr_err_net:"अभी स्थिति नहीं देख सके। कृपया बाद में कोशिश करें या हमें कॉल करें।",tr_checking:"जाँच हो रही है...",tr_for:"इवेंट"
+ copy:"सर्वाधिकार सुरक्षित।",mb_call:"कॉल",mb_enq:"पूछताछ",fl_guests:"अनुमानित मेहमान / बजट",ph_guests:"जैसे 300 मेहमान / ₹1-2 लाख",fl_phone:"फ़ोन नंबर (WhatsApp)",fl_msg:"नोट्स",form_text:"अपने इवेंट की जानकारी भेजें। हम तारीख की उपलब्धता देखकर WhatsApp पर जवाब देंगे।",form_btn:"पूछताछ भेजें",cf_title:"पूछताछ मिल गई",cf_text:"आपका रेफरेंस नंबर:",cf_small:"कृपया यह नंबर संभालकर रखें। हमारी टीम को सूचना मिल गई है और जल्द संपर्क करेगी।",cf_wa:"WhatsApp पर जारी रखें",cf_brochure:"सर्विस लुकबुक डाउनलोड करें",cf_new:"नई पूछताछ",av_ok:"उपलब्ध",av_lim:"ज़्यादा मांग / सीमित स्लॉट",av_chk:"जाँच हो रही है...",av_err:"उपलब्धता अभी जाँची नहीं जा सकी",sending:"भेज रहे हैं...",err_send:"भेजा नहीं जा सका। कृपया WhatsApp या कॉल करें।",pdf_wait:"तैयार हो रहा है...",nav_packages:"पैकेज",nav_track:"बुकिंग ट्रैक करें",pk_eyebrow:"पैकेज एक्सप्लोरर",pk_title:"अपना परफेक्ट पैकेज चुनें",pk_text:"अपना इवेंट और टियर चुनें और तुरंत शुरुआती कीमत देखें। फाइनल कोटेशन मुफ़्त परामर्श के बाद बनता है।",pk_step1:"1. अपना इवेंट चुनें",pk_step2:"2. अपना टियर चुनें",tr_eyebrow:"क्लाइंट कॉर्नर",tr_title:"मेरी बुकिंग ट्रैक करें",tr_text:"आपको मिला Lead ID और अपना फ़ोन नंबर डालकर बुकिंग की स्थिति देखें।",tr_id:"Lead ID",tr_phone:"फ़ोन नंबर",tr_btn:"स्थिति देखें",cf_track:"मेरी बुकिंग ट्रैक करें",pk_from:"शुरुआती कीमत",pk_note:"यह अनुमानित शुरुआती कीमत है। फाइनल कोटेशन मुफ़्त परामर्श के बाद मिलेगा।",pk_cta:"इस पैकेज के साथ पूछताछ करें",pk_none:"पैकेज अभी उपलब्ध नहीं हैं। कृपया पूछताछ भेजें, हम विकल्प बताएंगे।",pk_chip:"चुना गया पैकेज:",tier_Silver:"सिल्वर",tier_Gold:"गोल्ड",tier_Royal:"रॉयल",td_Silver:"एसेंशियल",td_Gold:"प्रीमियम",td_Royal:"लक्ज़री",tr_s0:"पूछताछ मिली",tr_s1:"कोटेशन भेजा गया",tr_s2:"तारीख पक्की",tr_s3:"सेटअप तय",tr_m0:"आपकी पूछताछ मिल गई है। हमारी टीम जल्द संपर्क करेगी।",tr_m1:"आपका कोटेशन साझा हो चुका है। तारीख पक्की करने के लिए हमसे बात करें।",tr_m2:"आपकी तारीख पक्की है। सेटअप से कुछ दिन पहले हम समय की पुष्टि करेंगे।",tr_m3:"सेटअप की तैयारी चल रही है। हमारी टीम समय पर पहुँचेगी।",tr_done:"आपका इवेंट पूरा हो गया। हमें चुनने के लिए धन्यवाद!",tr_closed:"यह पूछताछ बंद कर दी गई है। नई योजना हो तो हमसे संपर्क करें।",tr_err:"इस Lead ID और फ़ोन नंबर से कोई बुकिंग नहीं मिली।",tr_err_net:"अभी स्थिति नहीं देख सके। कृपया बाद में कोशिश करें या हमें कॉल करें।",tr_checking:"जाँच हो रही है...",tr_for:"इवेंट",nav_gallery:"गैलरी",gal_eyebrow:"हमारा काम",gal_title:"हाल के इवेंट",gal_text:"हमारी सजावट की कुछ झलकियाँ।",av_na:"इस तारीख पर उपलब्ध नहीं। कृपया दूसरी तारीख चुनें।"
 },
 gu:{
  _title:"A One Event & Decoration | સંપૂર્ણ પરફેક્શન સાથે",
@@ -87,9 +87,9 @@ gu:{
  ok_sent:"આભાર! તમારી વિગતો સાથે WhatsApp ખુલી ગયું છે. ફક્ત Send દબાવો, અમે જલ્દી જવાબ આપીશું.",
  err_name:"કૃપા કરીને તમારું નામ લખો",err_phone:"કૃપા કરીને સાચો મોબાઇલ નંબર લખો",err_event:"કૃપા કરીને ઇવેન્ટ પસંદ કરો",
  foot_text:"લગ્ન, વિધિઓ અને દરેક ઉજવણી માટે શાનદાર સજાવટ. સંપૂર્ણ પરફેક્શન સાથે.",foot_services:"સેવાઓ",foot_links:"ઉપયોગી લિંક્સ",
- copy:"સર્વાધિકાર સુરક્ષિત.",mb_call:"કૉલ",mb_enq:"પૂછપરછ",fl_guests:"અંદાજિત મહેમાન / બજેટ",ph_guests:"દા.ત. 300 મહેમાન / ₹1-2 લાખ",fl_phone:"ફોન નંબર (WhatsApp)",fl_msg:"નોંધ",form_text:"તમારા ઇવેન્ટની માહિતી મોકલો. અમે તારીખની ઉપલબ્ધતા જોઈને WhatsApp પર જવાબ આપીશું.",form_btn:"પૂછપરછ મોકલો",cf_title:"પૂછપરછ મળી ગઈ",cf_text:"તમારો રેફરન્સ નંબર:",cf_small:"કૃપા કરીને આ નંબર સાચવી રાખો. અમારી ટીમને જાણ થઈ ગઈ છે અને જલ્દી સંપર્ક કરશે.",cf_wa:"WhatsApp પર ચાલુ રાખો",cf_brochure:"સર્વિસ લુકબુક ડાઉનલોડ કરો",cf_new:"નવી પૂછપરછ",av_ok:"ઉપલબ્ધ",av_lim:"વધુ માંગ / મર્યાદિત સ્લોટ",av_chk:"તપાસ ચાલુ છે...",av_err:"ઉપલબ્ધતા હમણાં તપાસી શકાઈ નથી",sending:"મોકલી રહ્યા છીએ...",err_send:"મોકલી શકાયું નથી. કૃપા કરીને WhatsApp અથવા કૉલ કરો.",pdf_wait:"તૈયાર થઈ રહ્યું છે...",nav_packages:"પેકેજ",nav_track:"બુકિંગ ટ્રૅક કરો",pk_eyebrow:"પેકેજ એક્સપ્લોરર",pk_title:"તમારું પરફેક્ટ પેકેજ પસંદ કરો",pk_text:"તમારો ઇવેન્ટ અને ટિયર પસંદ કરો અને તરત શરૂઆતની કિંમત જુઓ. ફાઇનલ કોટેશન મફત પરામર્શ પછી તૈયાર થાય છે.",pk_step1:"1. તમારો ઇવેન્ટ પસંદ કરો",pk_step2:"2. તમારો ટિયર પસંદ કરો",tr_eyebrow:"ક્લાયન્ટ કોર્નર",tr_title:"મારું બુકિંગ ટ્રૅક કરો",tr_text:"તમને મળેલ Lead ID અને તમારો ફોન નંબર નાખીને બુકિંગની સ્થિતિ જુઓ.",tr_id:"Lead ID",tr_phone:"ફોન નંબર",tr_btn:"સ્થિતિ જુઓ",cf_track:"મારું બુકિંગ ટ્રૅક કરો",pk_from:"શરૂઆતની કિંમત",pk_note:"આ અંદાજિત શરૂઆતની કિંમત છે. ફાઇનલ કોટેશન મફત પરામર્શ પછી મળશે.",pk_cta:"આ પેકેજ સાથે પૂછપરછ કરો",pk_none:"પેકેજ હમણાં ઉપલબ્ધ નથી. કૃપા કરીને પૂછપરછ મોકલો, અમે વિકલ્પો જણાવીશું.",pk_chip:"પસંદ કરેલ પેકેજ:",tier_Silver:"સિલ્વર",tier_Gold:"ગોલ્ડ",tier_Royal:"રૉયલ",td_Silver:"એસેન્શિયલ",td_Gold:"પ્રીમિયમ",td_Royal:"લક્ઝરી",tr_s0:"પૂછપરછ મળી",tr_s1:"કોટેશન મોકલ્યું",tr_s2:"તારીખ પાકી",tr_s3:"સેટઅપ નક્કી",tr_m0:"તમારી પૂછપરછ મળી ગઈ છે. અમારી ટીમ જલ્દી સંપર્ક કરશે.",tr_m1:"તમારું કોટેશન મોકલાઈ ગયું છે. તારીખ પાકી કરવા અમારી સાથે વાત કરો.",tr_m2:"તમારી તારીખ પાકી છે. સેટઅપના થોડા દિવસ પહેલાં અમે સમયની પુષ્ટિ કરીશું.",tr_m3:"સેટઅપની તૈયારી ચાલુ છે. અમારી ટીમ સમયસર પહોંચશે.",tr_done:"તમારો ઇવેન્ટ પૂરો થયો. અમને પસંદ કરવા બદલ આભાર!",tr_closed:"આ પૂછપરછ બંધ કરવામાં આવી છે. નવી યોજના હોય તો અમારો સંપર્ક કરો.",tr_err:"આ Lead ID અને ફોન નંબર માટે કોઈ બુકિંગ મળ્યું નથી.",tr_err_net:"હમણાં સ્થિતિ જોઈ શકાઈ નથી. કૃપા કરીને પછી પ્રયત્ન કરો અથવા અમને કૉલ કરો.",tr_checking:"તપાસ ચાલુ છે...",tr_for:"ઇવેન્ટ"
+ copy:"સર્વાધિકાર સુરક્ષિત.",mb_call:"કૉલ",mb_enq:"પૂછપરછ",fl_guests:"અંદાજિત મહેમાન / બજેટ",ph_guests:"દા.ત. 300 મહેમાન / ₹1-2 લાખ",fl_phone:"ફોન નંબર (WhatsApp)",fl_msg:"નોંધ",form_text:"તમારા ઇવેન્ટની માહિતી મોકલો. અમે તારીખની ઉપલબ્ધતા જોઈને WhatsApp પર જવાબ આપીશું.",form_btn:"પૂછપરછ મોકલો",cf_title:"પૂછપરછ મળી ગઈ",cf_text:"તમારો રેફરન્સ નંબર:",cf_small:"કૃપા કરીને આ નંબર સાચવી રાખો. અમારી ટીમને જાણ થઈ ગઈ છે અને જલ્દી સંપર્ક કરશે.",cf_wa:"WhatsApp પર ચાલુ રાખો",cf_brochure:"સર્વિસ લુકબુક ડાઉનલોડ કરો",cf_new:"નવી પૂછપરછ",av_ok:"ઉપલબ્ધ",av_lim:"વધુ માંગ / મર્યાદિત સ્લોટ",av_chk:"તપાસ ચાલુ છે...",av_err:"ઉપલબ્ધતા હમણાં તપાસી શકાઈ નથી",sending:"મોકલી રહ્યા છીએ...",err_send:"મોકલી શકાયું નથી. કૃપા કરીને WhatsApp અથવા કૉલ કરો.",pdf_wait:"તૈયાર થઈ રહ્યું છે...",nav_packages:"પેકેજ",nav_track:"બુકિંગ ટ્રૅક કરો",pk_eyebrow:"પેકેજ એક્સપ્લોરર",pk_title:"તમારું પરફેક્ટ પેકેજ પસંદ કરો",pk_text:"તમારો ઇવેન્ટ અને ટિયર પસંદ કરો અને તરત શરૂઆતની કિંમત જુઓ. ફાઇનલ કોટેશન મફત પરામર્શ પછી તૈયાર થાય છે.",pk_step1:"1. તમારો ઇવેન્ટ પસંદ કરો",pk_step2:"2. તમારો ટિયર પસંદ કરો",tr_eyebrow:"ક્લાયન્ટ કોર્નર",tr_title:"મારું બુકિંગ ટ્રૅક કરો",tr_text:"તમને મળેલ Lead ID અને તમારો ફોન નંબર નાખીને બુકિંગની સ્થિતિ જુઓ.",tr_id:"Lead ID",tr_phone:"ફોન નંબર",tr_btn:"સ્થિતિ જુઓ",cf_track:"મારું બુકિંગ ટ્રૅક કરો",pk_from:"શરૂઆતની કિંમત",pk_note:"આ અંદાજિત શરૂઆતની કિંમત છે. ફાઇનલ કોટેશન મફત પરામર્શ પછી મળશે.",pk_cta:"આ પેકેજ સાથે પૂછપરછ કરો",pk_none:"પેકેજ હમણાં ઉપલબ્ધ નથી. કૃપા કરીને પૂછપરછ મોકલો, અમે વિકલ્પો જણાવીશું.",pk_chip:"પસંદ કરેલ પેકેજ:",tier_Silver:"સિલ્વર",tier_Gold:"ગોલ્ડ",tier_Royal:"રૉયલ",td_Silver:"એસેન્શિયલ",td_Gold:"પ્રીમિયમ",td_Royal:"લક્ઝરી",tr_s0:"પૂછપરછ મળી",tr_s1:"કોટેશન મોકલ્યું",tr_s2:"તારીખ પાકી",tr_s3:"સેટઅપ નક્કી",tr_m0:"તમારી પૂછપરછ મળી ગઈ છે. અમારી ટીમ જલ્દી સંપર્ક કરશે.",tr_m1:"તમારું કોટેશન મોકલાઈ ગયું છે. તારીખ પાકી કરવા અમારી સાથે વાત કરો.",tr_m2:"તમારી તારીખ પાકી છે. સેટઅપના થોડા દિવસ પહેલાં અમે સમયની પુષ્ટિ કરીશું.",tr_m3:"સેટઅપની તૈયારી ચાલુ છે. અમારી ટીમ સમયસર પહોંચશે.",tr_done:"તમારો ઇવેન્ટ પૂરો થયો. અમને પસંદ કરવા બદલ આભાર!",tr_closed:"આ પૂછપરછ બંધ કરવામાં આવી છે. નવી યોજના હોય તો અમારો સંપર્ક કરો.",tr_err:"આ Lead ID અને ફોન નંબર માટે કોઈ બુકિંગ મળ્યું નથી.",tr_err_net:"હમણાં સ્થિતિ જોઈ શકાઈ નથી. કૃપા કરીને પછી પ્રયત્ન કરો અથવા અમને કૉલ કરો.",tr_checking:"તપાસ ચાલુ છે...",tr_for:"ઇવેન્ટ",nav_gallery:"ગેલેરી",gal_eyebrow:"અમારું કામ",gal_title:"તાજેતરના ઇવેન્ટ",gal_text:"અમારી સજાવટની કેટલીક ઝલક.",av_na:"આ તારીખે ઉપલબ્ધ નથી. કૃપા કરીને બીજી તારીખ પસંદ કરો."
 }};
-const EN_EXTRA={_title:document.title,err_name:"Please enter your name",err_phone:"Please enter a valid mobile number",err_event:"Please select an event",av_ok:"Available",av_lim:"High Demand / Limited Slots",av_chk:"Checking...",av_err:"Could not check availability right now",sending:"Sending...",err_send:"Could not send. Please WhatsApp or call us.",pdf_wait:"Preparing...",pk_from:"Starting from",pk_note:"Indicative starting price. Your final quote is prepared after a free consultation.",pk_cta:"Enquire with This Package",pk_none:"Packages are unavailable right now. Please send an enquiry and we will share options.",pk_chip:"Package selected:",tier_Silver:"Silver",tier_Gold:"Gold",tier_Royal:"Royal",td_Silver:"Essential",td_Gold:"Premium",td_Royal:"Luxury",tr_s0:"Enquiry Received",tr_s1:"Quote Shared",tr_s2:"Date Confirmed",tr_s3:"Setup Scheduled",tr_m0:"We have received your enquiry. Our team will contact you shortly.",tr_m1:"Your quotation has been shared. Talk to us to confirm your date.",tr_m2:"Your date is confirmed. We will confirm setup timing a few days before.",tr_m3:"Setup preparation is under way. Our team will arrive on time.",tr_done:"Your event is complete. Thank you for choosing us!",tr_closed:"This enquiry has been closed. Contact us any time for a new plan.",tr_err:"No booking found for this Lead ID and phone number.",tr_err_net:"Could not check the status right now. Please try again later or call us.",tr_checking:"Checking...",tr_for:"Event"};
+const EN_EXTRA={_title:document.title,err_name:"Please enter your name",err_phone:"Please enter a valid mobile number",err_event:"Please select an event",av_ok:"Available",av_lim:"High Demand / Limited Slots",av_chk:"Checking...",av_err:"Could not check availability right now",sending:"Sending...",err_send:"Could not send. Please WhatsApp or call us.",pdf_wait:"Preparing...",pk_from:"Starting from",pk_note:"Indicative starting price. Your final quote is prepared after a free consultation.",pk_cta:"Enquire with This Package",pk_none:"Packages are unavailable right now. Please send an enquiry and we will share options.",pk_chip:"Package selected:",tier_Silver:"Silver",tier_Gold:"Gold",tier_Royal:"Royal",td_Silver:"Essential",td_Gold:"Premium",td_Royal:"Luxury",tr_s0:"Enquiry Received",tr_s1:"Quote Shared",tr_s2:"Date Confirmed",tr_s3:"Setup Scheduled",tr_m0:"We have received your enquiry. Our team will contact you shortly.",tr_m1:"Your quotation has been shared. Talk to us to confirm your date.",tr_m2:"Your date is confirmed. We will confirm setup timing a few days before.",tr_m3:"Setup preparation is under way. Our team will arrive on time.",tr_done:"Your event is complete. Thank you for choosing us!",tr_closed:"This enquiry has been closed. Contact us any time for a new plan.",tr_err:"No booking found for this Lead ID and phone number.",tr_err_net:"Could not check the status right now. Please try again later or call us.",tr_checking:"Checking...",tr_for:"Event",nav_gallery:"Gallery",gal_eyebrow:"Our Work",gal_title:"Recent Celebrations",gal_text:"A glimpse of the decor we have created.",av_na:"Not available on this date. Please choose another date."};
 
 /* Remember the English text already in the page */
 document.querySelectorAll('[data-i18n]').forEach(el=>el.dataset.en=el.innerHTML);
@@ -112,6 +112,7 @@ function setLang(lang){
   document.title=t('_title');
   document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang));
   try{localStorage.setItem('aone-lang',lang)}catch(e){}
+  if(window.__applyCms)window.__applyCms();
 }
 document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
 const urlLang=new URLSearchParams(location.search).get('lang');
@@ -145,7 +146,7 @@ if('IntersectionObserver' in window){
 /* ---------- Enquiry form -> Cloudflare Worker API ---------- */
 const CFG=window.AONE||{};
 const API=(CFG.API_BASE||'').replace(/\/$/,'');
-const WA=CFG.WA_NUMBER||'918487926923';
+let WA=CFG.WA_NUMBER||'918487926923';
 const g=id=>document.getElementById(id);
 const v=id=>g(id).value.trim();
 const fDate=g('fDate');
@@ -183,7 +184,7 @@ function showAvail(state){
   availState=state;
   availBox.className='avail';
   if(!state){availBox.textContent='';return}
-  const map={ok:['show ok','av_ok','\u2713 '],limited:['show limited','av_lim','\u26A0 '],wait:['show wait','av_chk',''],err:['show wait','av_err','']};
+  const map={ok:['show ok','av_ok','\u2713 '],limited:['show limited','av_lim','\u26A0 '],na:['show bad','av_na','\u26D4 '],wait:['show wait','av_chk',''],err:['show wait','av_err','']};
   const m=map[state];availBox.className='avail '+m[0];availBox.textContent=m[2]+t(m[1]);
 }
 async function checkAvailability(){
@@ -193,7 +194,7 @@ async function checkAvailability(){
   try{
     const r=await api('/api/availability?date='+encodeURIComponent(d));
     if(seq!==availSeq)return;
-    showAvail(r.status==='available'?'ok':'limited');
+    showAvail(r.status==='available'?'ok':r.status==='unavailable'?'na':'limited');
   }catch(e){if(seq===availSeq)showAvail('err')}
 }
 fDate.addEventListener('change',()=>{clearTimeout(availTimer);availTimer=setTimeout(checkAvailability,250)});
@@ -239,53 +240,79 @@ form.addEventListener('submit',async e=>{
 });
 g('cfNew').addEventListener('click',()=>{form.reset();showAvail(null);clearPackage();form.hidden=false;g('confirmBox').hidden=true;form.scrollIntoView({behavior:'smooth',block:'start'})});
 
-/* ---------- Service Lookbook PDF (client side, free) ---------- */
-function loadScript(src){return new Promise((res,rej)=>{const s=document.createElement('script');s.src=src;s.onload=res;s.onerror=()=>rej(new Error('load '+src));document.head.appendChild(s)})}
-const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const tx=k=>{if(LANG!=='en')return t(k);const el=document.querySelector('[data-i18n="'+k+'"]');return el?el.dataset.en:k};
+/* ---------- Enquiry receipt + service lookbook PDF (drawn with jsPDF, never blank) ---------- */
+function loadScriptTag(src){return new Promise((res,rej)=>{const s=document.createElement('script');s.src=src;s.onload=res;s.onerror=()=>rej(new Error('load '+src));document.head.appendChild(s)})}
+const fmtPhone=d=>{const x=String(d).replace(/\D/g,'').slice(-10);return '+91 '+x.slice(0,5)+' '+x.slice(5)};
+function brandInfo(){
+  const c=(CMS.config||{});
+  return {address:c.address||CFG.ADDRESS||'',phones:(c.phones&&c.phones.length?c.phones.map(fmtPhone):(CFG.PHONES||[])),email:c.email||CFG.EMAIL||'',instagram:c.instagram||CFG.INSTAGRAM||''};
+}
 async function downloadLookbook(){
   const btn=g('cfBrochure');const label=btn.querySelector('span');const old=label.textContent;
   btn.disabled=true;label.textContent=t('pdf_wait');
   try{
-    if(!window.html2pdf)await loadScript('https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js');
-    const gold='#D4AF37',navy='#0A1628';
-    const rows=[1,2,3,4,5,6,7,8,9].map(i=>`<div style="display:flex;gap:14px;padding:13px 0;border-bottom:1px solid rgba(212,175,55,.3)">
-      <div style="font:700 26px 'Cormorant Garamond',serif;color:${gold};width:44px">0${i}</div>
-      <div><div style="font:700 19px 'Cormorant Garamond','Noto Serif Devanagari','Noto Serif Gujarati',serif;color:#fff">${esc(tx('s'+i))}</div>
-      <div style="font:300 12px Poppins,'Noto Sans Gujarati',sans-serif;color:#c3cde0;line-height:1.5;margin-top:2px">${esc(tx('d'+i))}</div></div></div>`).join('');
-    const phones=(CFG.PHONES||[]).map(esc).join(' &nbsp;|&nbsp; ');
-    const root=document.createElement('div');
-    root.style.cssText='position:fixed;left:-10000px;top:0;width:794px;';
-    root.innerHTML=`
-    <div style="width:794px;height:1120px;background:radial-gradient(circle at 50% 35%,#1B3560,${navy} 70%);color:#fff;text-align:center;box-sizing:border-box;padding:90px 60px;border:14px solid ${navy};outline:2px solid ${gold};outline-offset:-30px;page-break-after:always">
-      <img src="assets/logo-pdf.png" style="width:400px;height:400px;margin:40px auto 24px;display:block;border-radius:50%;border:4px solid #D4AF37">
-      <div style="font:600 14px Poppins,sans-serif;letter-spacing:8px;color:${gold}">CURATED TO PERFECTION</div>
-      <div style="width:120px;height:2px;background:${gold};margin:40px auto"></div>
-      <div style="font:700 46px 'Cormorant Garamond',serif">Service Lookbook</div>
-      <div style="font:300 15px Poppins,sans-serif;color:#c3cde0;margin-top:14px">Weddings &middot; Ceremonies &middot; Celebrations</div>
-      <div style="margin-top:210px;font:400 13px Poppins,sans-serif;color:${gold}">${esc(CFG.ADDRESS||'')}</div>
-    </div>
-    <div style="width:794px;height:1120px;background:${navy};color:#fff;box-sizing:border-box;padding:60px 56px;border:14px solid ${navy};outline:2px solid ${gold};outline-offset:-30px">
-      <div style="font:700 36px 'Cormorant Garamond','Noto Serif Devanagari','Noto Serif Gujarati',serif;color:${gold};text-align:center">${esc(tx('svc_title'))}</div>
-      <div style="margin-top:14px">${rows}</div>
-      <div style="margin-top:26px;text-align:center;font:400 12.5px Poppins,sans-serif;color:#F3E5AB;line-height:1.9">
-        ${phones}<br>${esc(CFG.EMAIL||'')} &nbsp;|&nbsp; Instagram ${esc(CFG.INSTAGRAM||'')}
-        ${lastLead?'<br>Your Lead ID: <b style="color:#fff">'+esc(lastLead.id)+'</b>':''}
-      </div>
-    </div>`;
-    document.body.appendChild(root);
-    try{
-      if(document.fonts&&document.fonts.ready)await document.fonts.ready;
-      await window.html2pdf().set({margin:0,filename:'A-One-Service-Lookbook.pdf',image:{type:'jpeg',quality:.95},
-        html2canvas:{scale:2,useCORS:true,backgroundColor:navy},jsPDF:{unit:'px',format:[794,1123],hotfixes:['px_scaling'],orientation:'portrait'},
-        pagebreak:{mode:['css']}}).from(root).save();
-    }finally{root.remove()}
+    if(!window.AonePDF)await loadScriptTag('pdf.js');
+    const d=Object.assign({},lastLead&&lastLead.payload,{lead_id:lastLead?lastLead.id:''});
+    const blob=await window.AonePDF.lookbook(d,brandInfo());
+    const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='A-One-Receipt-'+(d.lead_id||'enquiry')+'.pdf';
+    document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000);
   }catch(e){
     alert('Could not create the PDF. Please check your internet connection and try again.');
   }finally{btn.disabled=false;label.textContent=old}
 }
 g('cfBrochure').addEventListener('click',downloadLookbook);
 
+/* ---------- Website CMS (text, contact details, gallery) managed from the admin panel ---------- */
+var CMS={config:null,gallery:[]};
+try{const c=JSON.parse(localStorage.getItem('aone-cms')||'null');if(c&&c.config)CMS=c}catch(_){}
+const LKEY={en:'',hi:'_hi',gu:'_gu'};
+/* admin text for the active language; Hindi / Gujarati fall back to the built-in translation when left empty */
+const cmsText=(cfg,base)=>{const k=LKEY[LANG]||'';return k?(cfg[base+k]||''):(cfg[base]||'')};
+function applyCms(){
+  const c=CMS.config;if(!c)return;
+  const setText=(sel,val)=>{if(!val)return;document.querySelectorAll(sel).forEach(el=>{el.textContent=val})};
+  setText('[data-i18n="hero_title"]',cmsText(c,'hero_title'));
+  setText('[data-i18n="hero_text"]',cmsText(c,'hero_subtitle'));
+  const annEl=g('announce');
+  if(annEl){const txt=cmsText(c,'announcement')||c.announcement||'';annEl.textContent=txt;annEl.hidden=!txt}
+  const phones=(c.phones||[]).filter(Boolean);
+  if(phones.length){
+    const box=document.querySelector('.phones');
+    if(box){box.textContent='';phones.forEach(p=>{const a=document.createElement('a');a.href='tel:+91'+p;a.textContent=fmtPhone(p);box.append(a)})}
+    document.querySelectorAll('a[href^="tel:"]').forEach(a=>{if(!a.closest('.phones')){a.href='tel:+91'+phones[0];if(a.textContent.trim().startsWith('+91'))a.textContent=fmtPhone(phones[0])}});
+  }
+  if(c.whatsapp){WA=c.whatsapp;document.querySelectorAll('a[href^="https://wa.me/"]').forEach(a=>{a.href='https://wa.me/'+c.whatsapp})}
+  if(c.email){document.querySelectorAll('a[href^="mailto:"]').forEach(a=>{a.href='mailto:'+c.email;if(a.textContent.includes('@'))a.textContent=c.email})}
+  if(c.instagram){const h=c.instagram.replace(/^@/,'');document.querySelectorAll('a[href*="instagram.com/"]').forEach(a=>{a.href='https://www.instagram.com/'+h;if(a.textContent.trim().charAt(0)==='@')a.textContent='@'+h})}
+  if(c.address){document.querySelectorAll('[data-i18n="addr"]').forEach(a=>{a.textContent=c.address;a.href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(c.address)})}
+}
+window.__applyCms=applyCms;
+function renderGallery(){
+  const sec=g('gallery'),grid=g('galGrid'),nav=g('navGallery');
+  if(!sec)return;
+  grid.textContent='';
+  const items=(CMS.gallery||[]).filter(x=>x&&x.image_url);
+  items.forEach(it=>{
+    const fig=mk('figure','gal-item'+(it.featured?' gal-feat':''));
+    const a=mk('a','');a.href=it.image_url;a.target='_blank';a.rel='noopener';
+    const img=document.createElement('img');img.loading='lazy';img.decoding='async';img.alt=it.title||'';img.src=it.image_url;
+    img.onerror=()=>{fig.remove();if(!grid.children.length){sec.hidden=true;if(nav)nav.hidden=true}};
+    a.append(img);
+    const cap=mk('figcaption','');
+    const meta=[it.category,it.venue].filter(Boolean).join(' \u00B7 ');
+    if(meta)cap.append(mk('small','',meta));
+    cap.append(mk('b','',it.title||''));
+    fig.append(a,cap);grid.append(fig);
+  });
+  sec.hidden=!items.length;if(nav)nav.hidden=!items.length;
+}
+function loadCms(){
+  api('/api/public-config').then(r=>{
+    CMS={config:r.config||null,gallery:r.gallery||[]};
+    try{localStorage.setItem('aone-cms',JSON.stringify(CMS))}catch(_){}
+    applyCms();renderGallery();
+  }).catch(()=>{});
+}
 
 /* ---------- Package Explorer (reads tiered packages from the API) ---------- */
 const EV_KEY={'Wedding Decoration':'s1','Ring Ceremony':'s2','Haldi Decoration':'s3','Shreemant Decoration':'s4','Couple Entry':'s5','Room Decoration':'s6','Birthday Decoration':'s7','Opening Decoration':'s8','All Event Orders':'s9'};
@@ -303,7 +330,7 @@ function renderEst(){
   if(!events.includes(estEv))estEv=events[0];
   events.forEach(type=>{
     const b=mk('button','est-btn',evName(type));b.type='button';b.setAttribute('role','radio');b.setAttribute('aria-checked',type===estEv);
-    b.onclick=()=>{estEv=type;renderEst()};evBox.append(b);
+    b.onclick=()=>{estEv=type;const f=PK.find(p=>p.event_type===type&&p.featured);if(f)estTier=f.tier;renderEst()};evBox.append(b);
   });
   TIERS.forEach(tier=>{
     const has=PK.some(p=>p.event_type===estEv&&p.tier===tier);
@@ -315,7 +342,7 @@ function renderEst(){
   let pkg=PK.find(p=>p.event_type===estEv&&p.tier===estTier);
   if(!pkg){pkg=PK.find(p=>p.event_type===estEv);if(pkg)estTier=pkg.tier}
   if(!pkg)return;
-  card.append(mk('span','eyebrow',t('tier_'+pkg.tier)+' \u00B7 '+t('td_'+pkg.tier)),mk('h3','',evName(pkg.event_type)),
+  card.append(mk('span','eyebrow',(pkg.featured?'\u2605 ':'')+t('tier_'+pkg.tier)+' \u00B7 '+t('td_'+pkg.tier)),mk('h3','',evName(pkg.event_type)),
     mk('div','est-from',t('pk_from')),mk('div','est-price gold-text',inr(pkg.price)));
   const ul=mk('ul','est-list');(pkg.highlights||[]).forEach(h=>ul.append(mk('li','',h)));card.append(ul,mk('p','est-note',t('pk_note')));
   const cta=mk('button','btn btn-gold',t('pk_cta'));cta.type='button';cta.onclick=()=>applyPackage(pkg);card.append(cta);
@@ -370,6 +397,8 @@ g('trackForm').addEventListener('submit',async e=>{
 try{const last=localStorage.getItem('aone-last-lead');if(last)g('tId').value=last}catch(_){}
 document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>{renderEst();renderTrack();
   if(pkgLine===''){}}));
+applyCms();renderGallery();loadCms();
+
 /* ---------- Highlight current section in menu ---------- */
 if('IntersectionObserver' in window){
   const links={};document.querySelectorAll('#nav a:not(.btn)').forEach(a=>links[a.getAttribute('href').slice(1)]=a);

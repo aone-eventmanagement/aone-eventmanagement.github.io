@@ -31,7 +31,6 @@ h1,h2,h3{font-family:var(--serif);font-weight:600;color:#fff}
 .btn[disabled]{opacity:.55;cursor:progress}
 .btn.gold{background:var(--grad);color:var(--navy);border-color:transparent}
 .btn.wa{background:#25d366;color:#06361a;border-color:transparent}
-.btn.fill{background:var(--soft)}
 .btn.danger{border-color:#e5645e;color:var(--bad)}
 .btn.sm{min-height:38px;padding:6px 12px;font-size:.78rem}
 .btn.ic{min-width:44px;padding:8px}
@@ -42,7 +41,8 @@ input::placeholder,textarea::placeholder{color:#66748f}
 input:focus,select:focus,textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(212,175,55,.18)}
 select option{background:var(--card)}
 textarea{min-height:84px;resize:vertical}
-input[type=checkbox]{accent-color:var(--gold)}
+input[type=checkbox]{accent-color:var(--gold);width:22px;height:22px;min-height:0;flex:none}
+.chk{display:flex;align-items:center;gap:10px;font-size:.9rem;font-weight:500;color:var(--text);margin:0;min-height:44px}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
@@ -50,6 +50,7 @@ input[type=checkbox]{accent-color:var(--gold)}
 .spacer{flex:1}
 .err{color:var(--bad);font-size:.85rem;margin-top:10px;min-height:1.2em}
 .sec-title{font:600 1.35rem var(--serif);color:#fff}
+.sub-title{font:600 1.15rem var(--serif);color:var(--gold-l);margin:18px 0 8px}
 /* login */
 #login{min-height:100vh;display:grid;place-items:center;padding:20px;background:radial-gradient(circle at 50% 30%,#16315c,#071120 70%)}
 #login .card{width:100%;max-width:360px;text-align:center;border-top:4px solid var(--gold)}
@@ -61,7 +62,7 @@ input[type=checkbox]{accent-color:var(--gold)}
 .tabs button span{font-size:1.2rem;line-height:1}
 .tabs button[aria-selected=true]{color:var(--gold)}
 .tabs button[aria-selected=true] span{filter:drop-shadow(0 0 6px rgba(212,175,55,.6))}
-/* chips */
+/* chips + badges */
 .chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:10px;scrollbar-width:none}
 .chip{flex:none;border:1.5px solid var(--line);background:var(--card);color:var(--gold-l);border-radius:30px;padding:6px 14px;font-size:.78rem;font-weight:600}
 .chip[aria-pressed=true]{background:var(--grad);color:var(--navy);border-color:transparent}
@@ -69,12 +70,12 @@ input[type=checkbox]{accent-color:var(--gold)}
 .badge{display:inline-block;padding:2px 10px;border-radius:20px;font-size:.68rem;font-weight:700;letter-spacing:.5px}
 .s-NEW{background:#16315c;color:#9cc0ff}.s-CONTACTED{background:#3d3010;color:#ffd978}.s-QUOTED{background:#2c2150;color:#c9b4ff}
 .s-CONFIRMED{background:#12361f;color:var(--ok)}.s-COMPLETED{background:#2a3347;color:#b8c3da}.s-LOST{background:#3d1a19;color:var(--bad)}.s-BLOCKED{background:#2a3347;color:#b8c3da}
-.s-Silver{background:#2a3347;color:#dfe6f2}.s-Gold{background:#3d3010;color:var(--gold-l)}.s-Royal{background:#2c2150;color:#d8c9ff}
-.lead h3{font-size:1.2rem;line-height:1.25}
+.s-Silver{background:#2a3347;color:#dfe6f2}.s-Gold{background:#3d3010;color:var(--gold-l)}.s-Royal{background:#2c2150;color:#d8c9ff}.s-OFF{background:#3d1a19;color:var(--bad)}.s-STAR{background:var(--grad);color:var(--navy)}
+.lead h3,.bill h3,.pkg h3,.gal h3{font-size:1.2rem;line-height:1.25}
 .lead .meta{display:grid;grid-template-columns:1fr 1fr;gap:3px 12px;margin:8px 0;font-size:.82rem;color:var(--muted)}
 .lead .meta b{color:var(--text);font-weight:500;word-break:break-word}
 .lead .meta .full{grid-column:1/-1}
-.lead .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
 .lead select{width:auto;min-height:38px;font-size:.78rem;padding:4px 8px}
 /* line editor */
 .item{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px 0;border-bottom:1px dashed var(--line)}
@@ -85,6 +86,21 @@ input[type=checkbox]{accent-color:var(--gold)}
 .totals .grand{border-top:2px solid var(--gold);margin-top:6px;padding-top:8px;font-weight:700;font-size:1.05rem}
 .totals .bal{font:700 1.2rem var(--serif);color:var(--gold);background:var(--navy);border:1.5px solid var(--gold);border-radius:10px;padding:10px 12px;margin-top:8px}
 .hist .h{display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+/* KPIs + bills */
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.kpi small{display:block;color:var(--gold);font-size:.66rem;font-weight:700;letter-spacing:1px;text-transform:uppercase}
+.kpi b{display:block;font:700 1.25rem var(--serif);color:#fff;margin-top:2px;word-break:break-word}
+.kpi.hot{background:var(--navy);border:1.5px solid var(--gold)}
+.kpi.hot b{color:var(--gold)}
+.kpi b.neg{color:var(--bad)}
+.bill .nums{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:10px 0 6px}
+.bill .nums div{background:var(--navy);border:1px solid var(--line);border-radius:10px;padding:6px 8px;text-align:center}
+.bill .nums small{display:block;color:var(--muted);font-size:.64rem}
+.bill .nums b{font-size:.88rem;color:var(--gold-l)}
+.bill .nums .due b{color:var(--bad)}
+.prog{height:8px;background:#1d2d4a;border-radius:8px;overflow:hidden;margin-top:6px}
+.prog i{display:block;height:100%;background:var(--grad)}
 /* calendar */
 .cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
 .cal .dow{text-align:center;font-size:.7rem;color:var(--muted);font-weight:700}
@@ -100,8 +116,6 @@ input[type=checkbox]{accent-color:var(--gold)}
 .dot.BLOCKED{background:#56627c;color:#fff}.dot.COMPLETED{background:#2a3347;color:#b8c3da}
 .legend{display:flex;gap:12px;flex-wrap:wrap;font-size:.75rem;margin:10px 0}
 /* checklist */
-.prog{height:8px;background:#1d2d4a;border-radius:8px;overflow:hidden;margin-top:6px}
-.prog i{display:block;height:100%;background:var(--grad)}
 .ck-cat{font:600 1.15rem var(--serif);color:var(--gold-l);margin:14px 0 4px;padding-bottom:3px;border-bottom:1.5px solid var(--gold)}
 .ck{display:flex;align-items:flex-start;gap:12px;padding:12px 4px;border-bottom:1px solid var(--line);min-height:52px;margin:0;font-size:.95rem;font-weight:400;color:var(--text)}
 .ck input{width:26px;height:26px;min-height:0;flex:none}
@@ -109,6 +123,12 @@ input[type=checkbox]{accent-color:var(--gold)}
 .ck span{flex:1}
 .warn{background:#3d3010;border:1px solid var(--gold-d);color:var(--gold-l);padding:8px 12px;border-radius:10px;font-size:.84rem;margin:8px 0}
 .pill{background:#3d1a19;color:var(--bad)}
+/* gallery + packages */
+.gal{display:flex;gap:12px;align-items:center}
+.gal img{width:84px;height:64px;object-fit:cover;border-radius:10px;border:1px solid var(--line);background:var(--navy);flex:none}
+.gal .info{flex:1;min-width:0}
+.pkg-price{font:700 1.25rem var(--serif);color:var(--gold)}
+.preview{width:100%;max-height:170px;object-fit:cover;border-radius:10px;border:1px solid var(--line);margin-top:8px;background:var(--navy)}
 /* dialogs */
 dialog{border:1px solid var(--gold);border-radius:16px;padding:18px;width:min(560px,94vw);max-height:92vh;overflow:auto;background:var(--card);color:var(--text);box-shadow:0 20px 60px rgba(0,0,0,.7);margin:auto}
 dialog::backdrop{background:rgba(2,6,14,.75)}
@@ -120,11 +140,14 @@ dialog h3{font-size:1.35rem;margin-bottom:10px}
 .profit .net b.neg{color:var(--bad)}.profit .net b.pos{color:var(--ok)}
 .ex{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid var(--line)}
 .ex div{flex:1;min-width:0}
-.pkg h3{font-size:1.2rem}
+.more-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.more-grid .btn{min-height:64px;flex-direction:column;font-size:.85rem}
+.more-grid .btn span{font-size:1.4rem}
+.site-card h3{font-size:1.15rem;margin-bottom:10px}
 #toast{position:fixed;left:50%;bottom:92px;transform:translateX(-50%);background:var(--navy);color:#fff;border:1px solid var(--gold);padding:10px 18px;border-radius:30px;font-size:.85rem;z-index:99;max-width:90vw;opacity:0;pointer-events:none;transition:opacity .25s;text-align:center}
 #toast.show{opacity:1}
-@media(min-width:760px){.item{grid-template-columns:150px 1fr 80px 110px 140px}.item .full,.item .amt{grid-column:auto}.item .amt{align-self:end;padding-bottom:10px}.day{min-height:92px}.dot{font-size:.7rem}.tabs button{font-size:.75rem}}
-@media(max-width:520px){.grid3{grid-template-columns:1fr 1fr}.lead .meta{grid-template-columns:1fr}.top b{font-size:.85rem}}
+@media(min-width:760px){.item{grid-template-columns:150px 1fr 80px 110px 140px}.item .full,.item .amt{grid-column:auto}.item .amt{align-self:end;padding-bottom:10px}.day{min-height:92px}.dot{font-size:.7rem}.tabs button{font-size:.75rem}.kpis{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:520px){.grid3{grid-template-columns:1fr 1fr}.lead .meta{grid-template-columns:1fr}.top b{font-size:.85rem}.bill .nums{grid-template-columns:1fr 1fr}}
 </style>
 </head>
 <body>
@@ -145,7 +168,7 @@ dialog h3{font-size:1.35rem;margin-bottom:10px}
   <header class="top">
     <img src="assets/logo-sm.png" alt="">
     <b>A ONE OPERATIONS</b>
-    <button class="btn sm ic" id="settingsBtn" title="Settings, UPI and backup" aria-label="Settings">&#9881;</button>
+    <button class="btn sm ic" id="settingsBtn" title="Website settings, UPI and backup" aria-label="Settings">&#9881;</button>
     <button class="btn sm ic" id="refreshBtn" title="Reload data" aria-label="Reload">&#8635;</button>
     <button class="btn sm" id="logoutBtn">Logout</button>
   </header>
@@ -153,7 +176,10 @@ dialog h3{font-size:1.35rem;margin-bottom:10px}
   <main class="wrap">
     <!-- LEADS -->
     <section id="tab-leads">
-      <input id="search" type="search" placeholder="Search name, phone or lead ID" style="margin-bottom:10px">
+      <div class="row" style="margin-bottom:10px">
+        <input id="search" type="search" placeholder="Search name, phone or lead ID" style="flex:1;min-width:180px">
+        <button class="btn gold" id="newBooking">+ New Booking</button>
+      </div>
       <div class="chips" id="chips"></div>
       <div id="leadList"></div>
     </section>
@@ -178,7 +204,7 @@ dialog h3{font-size:1.35rem;margin-bottom:10px}
         <div class="grid3">
           <div><label for="qDiscount">Discount (&#8377;)</label><input id="qDiscount" type="number" min="0" step="1" value="0" inputmode="decimal"></div>
           <div><label for="qAdvPct">Advance %</label><input id="qAdvPct" type="number" min="0" max="100" step="1" value="50" inputmode="decimal"></div>
-          <div><label for="qAdvAmt">Advance amount (&#8377;)</label><input id="qAdvAmt" type="number" min="0" step="1" inputmode="decimal"></div>
+          <div><label for="qAdvAmt">Advance / paid (&#8377;)</label><input id="qAdvAmt" type="number" min="0" step="1" inputmode="decimal"></div>
         </div>
         <div class="totals" style="margin-top:14px">
           <div class="t"><span>Subtotal</span><span id="tSub">&#8377;0</span></div>
@@ -212,18 +238,48 @@ dialog h3{font-size:1.35rem;margin-bottom:10px}
         <div class="legend">
           <span class="dot CONFIRMED" style="display:inline-block">Confirmed</span><span class="dot QUOTED" style="display:inline-block">Quoted</span>
           <span class="dot BLOCKED" style="display:inline-block">Blocked</span><span class="dot COMPLETED" style="display:inline-block">Done</span>
+          <span class="spacer"></span><button class="btn sm gold" id="newBooking2">+ New Booking</button>
         </div>
         <div class="cal" id="calGrid"></div>
       </div>
       <div class="card" id="dayCard" hidden>
         <h3 id="dayTitle"></h3>
         <div id="dayList"></div>
-        <form id="blockForm" class="row" style="margin-top:12px">
-          <input id="blockTitle" placeholder="Block reason (e.g. Vendor holiday)" style="flex:1;min-width:160px">
-          <select id="blockSlot" style="width:auto"><option>Full Day</option><option>Morning</option><option>Evening</option></select>
-          <button class="btn sm">Block date</button>
+        <form id="blockForm" style="margin-top:12px">
+          <div class="grid2">
+            <div style="grid-column:1/-1"><label for="blockTitle">Block this date (festival, unavailable, vendor holiday)</label><input id="blockTitle" placeholder="Reason, e.g. Diwali"></div>
+            <div><label for="blockTo">Block until (optional)</label><input id="blockTo" type="date"></div>
+            <div><label for="blockSlot">Slot</label><select id="blockSlot"><option>Full Day</option><option>Morning</option><option>Evening</option></select></div>
+          </div>
+          <div class="row" style="margin-top:10px"><button class="btn sm gold">Block date(s)</button><span class="muted">A full-day block shows "Not Available" on the website.</span></div>
         </form>
       </div>
+    </section>
+
+    <!-- BILLS & REPORTS -->
+    <section id="tab-bills" hidden>
+      <h2 class="sec-title">Bills &amp; Reports</h2>
+      <div class="chips" id="rangeChips" style="margin-top:10px">
+        <button class="chip" data-r="month" aria-pressed="true">This month</button>
+        <button class="chip" data-r="3m" aria-pressed="false">Last 3 months</button>
+        <button class="chip" data-r="all" aria-pressed="false">All time</button>
+        <button class="chip" data-r="custom" aria-pressed="false">Custom</button>
+      </div>
+      <div class="row" id="customRange" hidden style="margin-bottom:10px">
+        <input id="rFrom" type="date" style="flex:1;min-width:140px" aria-label="From"><input id="rTo" type="date" style="flex:1;min-width:140px" aria-label="To">
+        <button class="btn sm gold" id="rApply">Apply</button>
+      </div>
+      <p class="muted" id="rLabel"></p>
+      <div class="kpis" id="kpis"></div>
+      <div class="row">
+        <button class="btn gold" id="repPdf">Download Report PDF</button>
+        <button class="btn" id="repCsv">Export CSV (Excel)</button>
+      </div>
+      <p class="err" id="repErr" role="alert"></p>
+      <h3 class="sub-title">Bookings in this period</h3>
+      <div id="billList"></div>
+      <h3 class="sub-title">Pending balance follow-up (all events)</h3>
+      <div id="pendList"></div>
     </section>
 
     <!-- CHECKLIST -->
@@ -234,11 +290,80 @@ dialog h3{font-size:1.35rem;margin-bottom:10px}
 
     <!-- PACKAGES -->
     <section id="tab-pkg" hidden>
-      <div class="row" style="margin-bottom:12px">
-        <div style="flex:1"><h2 class="sec-title">Packages &amp; Rates</h2><p class="muted">Edit your real rates here. Packages with a tier (Silver / Gold / Royal) appear in the website Package Explorer.</p></div>
+      <div class="row" style="margin-bottom:10px">
+        <div style="flex:1;min-width:200px"><h2 class="sec-title">Packages &amp; Rates</h2><p class="muted">Changes show on the website Package Explorer and in the Quote builder. Only packages with a tier appear on the website.</p></div>
         <button class="btn gold" id="pkgNew">+ New package</button>
       </div>
+      <div class="chips" id="pkgChips"></div>
       <div id="pkgList"></div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="tab-gal" hidden>
+      <div class="row" style="margin-bottom:10px">
+        <div style="flex:1;min-width:200px"><h2 class="sec-title">Gallery &amp; Showcase</h2><p class="muted">Photos you add here appear in the "Recent Celebrations" section of your website.</p></div>
+        <button class="btn gold" id="galNew">+ Add photo</button>
+      </div>
+      <div id="galList"></div>
+    </section>
+
+    <!-- WEBSITE SETTINGS (CMS) -->
+    <section id="tab-site" hidden>
+      <h2 class="sec-title" style="margin-bottom:4px">Website Settings</h2>
+      <p class="muted" style="margin-bottom:12px">Everything here updates your public website. Leave a Hindi / Gujarati box empty to keep the built-in translation.</p>
+      <form id="siteForm">
+        <div class="card site-card">
+          <h3>Announcement banner</h3>
+          <div class="grid2">
+            <div style="grid-column:1/-1"><label for="sAnn">Banner text (English)</label><input id="sAnn" maxlength="160" placeholder="Wedding Season 2026-27 Bookings Open!"></div>
+            <div><label for="sAnnHi">Banner (Hindi)</label><input id="sAnnHi" maxlength="160"></div>
+            <div><label for="sAnnGu">Banner (Gujarati)</label><input id="sAnnGu" maxlength="160"></div>
+          </div>
+          <p class="muted" style="margin-top:6px">Leave all empty to hide the banner.</p>
+        </div>
+        <div class="card site-card">
+          <h3>Home page headline</h3>
+          <div class="grid2">
+            <div style="grid-column:1/-1"><label for="sHero">Hero title (English)</label><input id="sHero" maxlength="80" placeholder="Curated to Perfection"></div>
+            <div><label for="sHeroHi">Hero title (Hindi)</label><input id="sHeroHi" maxlength="80"></div>
+            <div><label for="sHeroGu">Hero title (Gujarati)</label><input id="sHeroGu" maxlength="80"></div>
+            <div style="grid-column:1/-1"><label for="sSub">Hero subtitle (English)</label><textarea id="sSub" maxlength="300" style="min-height:70px"></textarea></div>
+            <div><label for="sSubHi">Subtitle (Hindi)</label><textarea id="sSubHi" maxlength="300" style="min-height:70px"></textarea></div>
+            <div><label for="sSubGu">Subtitle (Gujarati)</label><textarea id="sSubGu" maxlength="300" style="min-height:70px"></textarea></div>
+          </div>
+        </div>
+        <div class="card site-card">
+          <h3>Contact details</h3>
+          <div class="grid2">
+            <div style="grid-column:1/-1"><label for="sPhones">Phone numbers (one per line, up to 6)</label><textarea id="sPhones" style="min-height:96px" placeholder="8487926923&#10;7984782588"></textarea></div>
+            <div><label for="sWa">WhatsApp number</label><input id="sWa" inputmode="tel" placeholder="8487926923"></div>
+            <div><label for="sEmail">Email</label><input id="sEmail" type="email" placeholder="aoneeventmanagement7@gmail.com"></div>
+            <div><label for="sInsta">Instagram handle</label><input id="sInsta" placeholder="@aone.event_management"></div>
+            <div><label for="sReview">Google review link</label><input id="sReview" inputmode="url" placeholder="https://g.page/r/.../review"></div>
+            <div style="grid-column:1/-1"><label for="sAddr">Office address</label><input id="sAddr" maxlength="160" placeholder="Ghanchi Dhal, Dholka - 382225"></div>
+          </div>
+        </div>
+        <div class="card site-card">
+          <h3>Payments &amp; invoices</h3>
+          <div class="grid2">
+            <div><label for="sUpi">UPI ID (payment QR on PDFs)</label><input id="sUpi" placeholder="name@okaxis" autocapitalize="off" maxlength="80"></div>
+            <div><label for="sUpiName">UPI payee name</label><input id="sUpiName" maxlength="40" placeholder="A One Event"></div>
+            <div><label for="sAdv">Default advance %</label><input id="sAdv" type="number" min="0" max="100" step="1" inputmode="decimal" placeholder="50"></div>
+            <div style="grid-column:1/-1"><label for="sTerms">Terms &amp; notes printed on quotations and invoices (one per line, empty = default terms)</label><textarea id="sTerms" style="min-height:130px" maxlength="1500"></textarea></div>
+          </div>
+        </div>
+        <p class="err" id="siteErr" role="alert"></p>
+        <div class="row"><button class="btn gold" id="siteSave">Save website settings</button><a class="btn" href="index.html" target="_blank" rel="noopener">View website</a></div>
+      </form>
+      <div class="card" style="margin-top:18px">
+        <h3 style="font-size:1.15rem;margin-bottom:6px">Backup (free)</h3>
+        <p class="muted" style="margin-bottom:10px">Download your data any time. CSV opens in Excel or Google Sheets.</p>
+        <div class="row">
+          <button class="btn sm gold" id="expCsv">Leads &amp; Bookings (CSV)</button>
+          <button class="btn sm" id="expOther">Quotes, Payments &amp; Expenses (CSV)</button>
+          <button class="btn sm" id="expJson">Full backup (JSON)</button>
+        </div>
+      </div>
     </section>
   </main>
 
@@ -246,10 +371,22 @@ dialog h3{font-size:1.35rem;margin-bottom:10px}
     <button role="tab" data-tab="leads" aria-selected="true"><span>&#128101;</span>Leads</button>
     <button role="tab" data-tab="quote" aria-selected="false"><span>&#128196;</span>Quote</button>
     <button role="tab" data-tab="cal" aria-selected="false"><span>&#128197;</span>Calendar</button>
-    <button role="tab" data-tab="check" aria-selected="false"><span>&#9989;</span>Checklist</button>
-    <button role="tab" data-tab="pkg" aria-selected="false"><span>&#128142;</span>Packages</button>
+    <button role="tab" data-tab="bills" aria-selected="false"><span>&#128176;</span>Bills</button>
+    <button role="tab" data-tab="more" aria-selected="false"><span>&#9776;</span>More</button>
   </nav>
 </div>
+
+<!-- More menu -->
+<dialog id="moreDlg">
+  <h3>More</h3>
+  <div class="more-grid">
+    <button class="btn" data-go="check"><span>&#9989;</span>Checklists</button>
+    <button class="btn" data-go="pkg"><span>&#128142;</span>Packages &amp; Rates</button>
+    <button class="btn" data-go="gal"><span>&#128247;</span>Gallery</button>
+    <button class="btn" data-go="site"><span>&#127760;</span>Website Settings</button>
+  </div>
+  <div class="row" style="margin-top:14px;justify-content:flex-end"><button class="btn sm" id="moreClose">Close</button></div>
+</dialog>
 
 <!-- Edit lead -->
 <dialog id="editDlg">
@@ -267,6 +404,43 @@ dialog h3{font-size:1.35rem;margin-bottom:10px}
       <button type="button" class="btn danger sm" id="eDelete">Delete lead</button>
       <span class="row"><button type="button" class="btn sm" id="eCancel">Cancel</button><button class="btn gold sm" id="eSave" value="save">Save</button></span>
     </div>
+  </form>
+</dialog>
+
+<!-- New booking (offline / walk-in) -->
+<dialog id="bookDlg">
+  <form id="bookForm">
+    <h3>New booking (offline / walk-in)</h3>
+    <div class="grid2">
+      <div><label for="bName">Client name</label><input id="bName" maxlength="60" required></div>
+      <div><label for="bPhone">Phone</label><input id="bPhone" inputmode="tel" maxlength="15" required></div>
+      <div><label for="bEvent">Event type</label><select id="bEvent"></select></div>
+      <div><label for="bStatus">Status</label><select id="bStatus"><option value="CONFIRMED">Confirmed (blocks the date)</option><option value="QUOTED">Quoted (tentative)</option></select></div>
+      <div><label for="bDate">Event date</label><input id="bDate" type="date" required></div>
+      <div><label for="bSlot">Slot</label><select id="bSlot"><option>Full Day</option><option>Morning</option><option>Evening</option></select></div>
+      <div style="grid-column:1/-1"><label for="bVenue">Venue / City</label><input id="bVenue" maxlength="80"></div>
+      <div style="grid-column:1/-1"><label for="bNotes">Internal notes</label><textarea id="bNotes" maxlength="500" style="min-height:64px"></textarea></div>
+    </div>
+    <p class="err" id="bErr" role="alert"></p>
+    <div class="row" style="justify-content:space-between"><button type="button" class="btn sm" id="bCancel">Cancel</button><button class="btn gold sm">Create booking</button></div>
+  </form>
+</dialog>
+
+<!-- Payments ledger -->
+<dialog id="payDlg">
+  <h3>Payments <span id="payId" style="color:var(--gold);font-size:1rem"></span></h3>
+  <div class="profit" id="paySum"></div>
+  <div id="payList"></div>
+  <form id="payForm" style="margin-top:12px">
+    <div class="grid2">
+      <div><label for="payAmt">Amount (&#8377;)</label><input id="payAmt" type="number" min="1" step="1" inputmode="decimal" required></div>
+      <div><label for="payLabel">Payment type</label><input id="payLabel" list="payLabels" value="Token Advance" maxlength="40"><datalist id="payLabels"><option>Token Advance</option><option>2nd Installment</option><option>Final Settlement</option><option>Other</option></datalist></div>
+      <div><label for="payMode">Mode</label><select id="payMode"><option>UPI</option><option>Cash</option><option>Bank Transfer</option></select></div>
+      <div><label for="payDate">Date</label><input id="payDate" type="date" required></div>
+      <div style="grid-column:1/-1"><label for="payNote">Note (optional)</label><input id="payNote" maxlength="120"></div>
+    </div>
+    <p class="err" id="payErr" role="alert"></p>
+    <div class="row" style="justify-content:space-between"><button type="button" class="btn sm" id="payClose">Close</button><button class="btn gold sm">Add payment</button></div>
   </form>
 </dialog>
 
@@ -296,6 +470,7 @@ dialog h3{font-size:1.35rem;margin-bottom:10px}
       <option value="consult">Consultation &amp; catalog</option>
       <option value="quote">Quote sent + advance reminder</option>
       <option value="setup">T-2 day setup confirmation</option>
+      <option value="balance">Balance payment reminder</option>
       <option value="thanks">Thank you + Google review</option></select></div>
     <div><label for="tplLang">Language</label><select id="tplLang"><option value="en">English</option><option value="gu">ગુજરાતી</option></select></div>
   </div>
@@ -307,42 +482,43 @@ dialog h3{font-size:1.35rem;margin-bottom:10px}
   </div>
 </dialog>
 
-<!-- Settings -->
-<dialog id="setDlg">
-  <form id="setForm">
-    <h3>Settings</h3>
-    <div class="grid2">
-      <div><label for="sUpi">UPI ID (for payment QR)</label><input id="sUpi" placeholder="name@okaxis" autocapitalize="off" maxlength="80"></div>
-      <div><label for="sName">Payee name on UPI</label><input id="sName" placeholder="A One Event" maxlength="40"></div>
-      <div style="grid-column:1/-1"><label for="sTerms">Terms &amp; conditions printed on PDFs (one per line, leave empty for defaults)</label><textarea id="sTerms" style="min-height:130px" maxlength="1500"></textarea></div>
-    </div>
-    <p class="err" id="sErr"></p>
-    <div class="row" style="justify-content:space-between"><button type="button" class="btn sm" id="sClose">Close</button><button class="btn gold sm">Save settings</button></div>
-  </form>
-  <hr style="border:0;border-top:1px solid var(--line);margin:18px 0">
-  <h3 style="font-size:1.15rem">Backup (free)</h3>
-  <p class="muted" style="margin-bottom:10px">Download your data any time. CSV opens in Excel / Google Sheets.</p>
-  <div class="row">
-    <button class="btn sm gold" id="expCsv">Export Leads &amp; Bookings (CSV)</button>
-    <button class="btn sm" id="expOther">Quotes &amp; Expenses (CSV)</button>
-    <button class="btn sm" id="expJson">Full backup (JSON)</button>
-  </div>
-</dialog>
-
 <!-- Package editor -->
 <dialog id="pkgDlg">
   <form id="pkgForm">
     <h3 id="pkgTitle">Package</h3>
-    <div class="grid3">
-      <div style="grid-column:span 3"><label for="pName">Package name</label><input id="pName" maxlength="80" required></div>
-      <div style="grid-column:span 2"><label for="pEvent">Event type</label><select id="pEvent"></select></div>
-      <div><label for="pTier">Tier</label><select id="pTier"><option value="">None (hidden on website)</option><option>Silver</option><option>Gold</option><option>Royal</option></select></div>
+    <div class="grid2">
+      <div style="grid-column:1/-1"><label for="pName">Package name</label><input id="pName" maxlength="80" required></div>
+      <div><label for="pEvent">Service category</label><select id="pEvent"></select></div>
+      <div><label for="pTier">Tier</label><select id="pTier"><option value="">None (not on website)</option><option>Silver</option><option>Gold</option><option>Royal</option></select></div>
+      <div><label for="pPrice">Price (&#8377;)</label><input id="pPrice" type="number" min="0" step="1" inputmode="decimal" placeholder="0 = sum of line items"></div>
+      <div style="display:flex;flex-direction:column;justify-content:flex-end"><label class="chk"><input type="checkbox" id="pFeat"> Featured</label><label class="chk"><input type="checkbox" id="pActive" checked> Enabled</label></div>
+      <div style="grid-column:1/-1"><label for="pIncl">Included items (one per line, shown as bullets on the website)</label><textarea id="pIncl" style="min-height:110px" placeholder="Mandap with fabric drapes&#10;Marigold and rose decoration"></textarea></div>
     </div>
-    <div class="row" style="margin-top:14px"><h3 style="font-size:1.1rem;margin:0">Line items</h3><span class="spacer"></span><button type="button" class="btn sm" id="pAdd">+ Add line</button></div>
-    <div id="pItems"></div>
-    <div class="row" style="margin-top:10px"><span class="muted">Package total</span><span class="spacer"></span><b id="pTotal" style="font:700 1.2rem var(--serif);color:var(--gold)"></b></div>
+    <details style="margin-top:12px"><summary style="cursor:pointer;color:var(--gold-l);font-weight:600">Line items for quotations (optional)</summary>
+      <div class="row" style="margin-top:8px"><span class="muted">These pre-fill the Quote builder. If you leave this empty, the quote gets a single line with the package price.</span><span class="spacer"></span><button type="button" class="btn sm" id="pAdd">+ Add line</button></div>
+      <div id="pItems"></div>
+      <div class="row" style="margin-top:8px"><span class="muted">Sum of line items</span><span class="spacer"></span><b id="pTotal" style="font:700 1.1rem var(--serif);color:var(--gold)"></b></div>
+    </details>
     <p class="err" id="pErr"></p>
     <div class="row" style="justify-content:space-between;margin-top:6px"><button type="button" class="btn sm" id="pCancel">Cancel</button><button class="btn gold sm">Save package</button></div>
+  </form>
+</dialog>
+
+<!-- Gallery editor -->
+<dialog id="galDlg">
+  <form id="galForm">
+    <h3 id="galTitle">Gallery photo</h3>
+    <div class="grid2">
+      <div style="grid-column:1/-1"><label for="gTitle">Title</label><input id="gTitle" maxlength="80" required placeholder="Royal Mandap, Shreeji Party Plot"></div>
+      <div><label for="gCat">Event category</label><select id="gCat"></select></div>
+      <div><label for="gVenue">Venue / City</label><input id="gVenue" maxlength="80"></div>
+      <div style="grid-column:1/-1"><label for="gUrl">Image link</label><input id="gUrl" inputmode="url" maxlength="600" required placeholder="https://...jpg"><p class="muted" style="margin-top:4px">Paste a direct image link (https). A Google Drive "share" link also works if the file is shared with anyone who has the link.</p>
+        <img id="gPrev" class="preview" alt="Preview" hidden></div>
+      <div><label for="gSort">Order (small number first)</label><input id="gSort" type="number" min="0" max="9999" value="0"></div>
+      <div style="display:flex;flex-direction:column;justify-content:flex-end"><label class="chk"><input type="checkbox" id="gFeat"> Featured (large card)</label><label class="chk"><input type="checkbox" id="gActive" checked> Visible on website</label></div>
+    </div>
+    <p class="err" id="gErr"></p>
+    <div class="row" style="justify-content:space-between"><button type="button" class="btn sm" id="gCancel">Cancel</button><button class="btn gold sm">Save photo</button></div>
   </form>
 </dialog>
 <div id="toast" role="status"></div>

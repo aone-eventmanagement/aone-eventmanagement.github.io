@@ -77,6 +77,7 @@
 <body>
 
 <header id="top">
+  <div class="announce" id="announce" role="status" hidden></div>
   <div class="wrap">
     <a href="#home" class="brand" aria-label="A One Event & Decoration home">
       <img class="brand-logo" src="assets/logo-sm.png" width="54" height="54" alt="A One Event & Decoration">
@@ -89,6 +90,7 @@
         <a href="#services" data-i18n="nav_services">Services</a>
         <a href="#packages" data-i18n="nav_packages">Packages</a>
         <a href="#process" data-i18n="nav_process">Process</a>
+        <a href="#gallery" id="navGallery" data-i18n="nav_gallery" hidden>Gallery</a>
         <a href="#track" data-i18n="nav_track">Track Booking</a>
         <a href="#contact" data-i18n="nav_contact">Contact</a>
         <a href="#contact" class="btn btn-gold" data-i18n="nav_book">Book Now</a>
@@ -251,6 +253,19 @@
         <svg class="art" viewBox="0 0 120 120" aria-hidden="true"><path d="M4 62c20-6 38 6 56 0s36-6 56 0"/><path d="M60 62c-14-14-28-12-28 0s14 14 28 0zM60 62c14-14 28-12 28 0s-14 14-28 0z"/><circle cx="60" cy="62" r="4"/><path d="M56 66l-12 30 8-4 4 8 6-32M64 66l12 30-8-4-4 8-6-32"/><path d="M96 14v10M91 19h10M24 18v8M20 22h8"/></svg>
         <div><small data-i18n="o5s">Business</small><h3 data-i18n="o5h">Grand Openings</h3></div></a>
     </div>
+  </div>
+</section>
+
+<!-- GALLERY (filled from the admin panel) -->
+<section class="gallery" id="gallery" hidden>
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="eyebrow" data-i18n="gal_eyebrow">Our Work</span>
+      <h2 data-i18n="gal_title">Recent Celebrations</h2>
+      <p data-i18n="gal_text">A glimpse of the decor we have created.</p>
+      <div class="divider" aria-hidden="true">✦</div>
+    </div>
+    <div class="gal-grid" id="galGrid"></div>
   </div>
 </section>
 
